@@ -68,4 +68,4 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     });
 
-// Copyright RZU Informatique
+// Site créé par RZD Informatique — © 2026

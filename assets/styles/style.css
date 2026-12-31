@@ -1,4 +1,3 @@
-
 html, body {
     height: auto !important;
     overflow-x: hidden !important;
@@ -524,7 +523,6 @@ to {
 }
 
 }
-/* Les points ont une cible tactile plus large que le dessin. */
 .nav-indicators {
     position: fixed;
     top: 50%;
@@ -608,7 +606,8 @@ to {
   }
 }
 
-/* Copyright RZU Informatique */
 
 
 html { -webkit-tap-highlight-color: transparent; }
+
+/* Site créé par RZD Informatique — © 2026 */

@@ -1,4 +1,3 @@
-// Be careful when changing this website or this JavaScript file. Retest JavaScript regularly to catch regressions.
 document.addEventListener('DOMContentLoaded', function() {
   const viewer = document.getElementById('fullscreen-viewer');
   if (viewer) {
@@ -79,4 +78,4 @@ function showSectionOnScroll() {
 window.addEventListener("scroll", showSectionOnScroll);
 window.addEventListener("load", showSectionOnScroll);
 
-// Copyright © 2026 RZU Informatique.
+// Site créé par RZD Informatique — © 2026

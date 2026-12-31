@@ -1,4 +1,3 @@
-// Be careful when changing this website or this JavaScript file. Retest JavaScript regularly to catch regressions.
 document.addEventListener('DOMContentLoaded', () => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const observer = new IntersectionObserver(entries => {
@@ -20,4 +19,4 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('#work .media').forEach(card => observer.observe(card));
 });
 
-// Copyright © 2026 RZU Informatique.
+// Site créé par RZD Informatique — © 2026

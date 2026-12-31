@@ -1,4 +1,3 @@
-// Be careful when changing this website or this JavaScript file. Retest JavaScript regularly to catch regressions.
 document.addEventListener('DOMContentLoaded', () => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const blocks = document.querySelectorAll('#zoom h2, #zoom .row > div');
@@ -15,4 +14,4 @@ document.addEventListener('DOMContentLoaded', () => {
     blocks.forEach(block => observer.observe(block));
 });
 
-// Copyright © 2026 RZU Informatique.
+// Site créé par RZD Informatique — © 2026

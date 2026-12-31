@@ -1,4 +1,3 @@
-
 body {
   width: min(calc(100% - 40px), 1180px);
   margin: 0 auto;
@@ -237,7 +236,6 @@ html:has(#fullscreen-viewer[open]) { overflow: hidden; }
 .gallery img { border-radius: 5px; box-shadow: none; }
 .custom-checklist li { margin-left: 0; }
 
-/* Les liens restent dans le flux, même sur les écrans très bas. */
 body > .back-arrow {
   display: inline-flex;
   align-items: center;
@@ -442,4 +440,4 @@ body > section .custom-checklist { padding-inline-start: 0; }
   li { line-height: 1.62; }
 }
 
-/* Copyright RZU Informatique */
+/* Site créé par RZD Informatique — © 2026 */

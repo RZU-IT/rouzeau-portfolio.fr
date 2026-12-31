@@ -1,4 +1,3 @@
-// Be careful when changing this website or this JavaScript file. Retest JavaScript regularly to catch regressions.
 document.addEventListener('DOMContentLoaded', () => {
     const links = Array.from(document.querySelectorAll('.nav-indicators .nav-link'));
     const sections = links.map(link => document.getElementById(link.hash.slice(1)));
@@ -40,4 +39,4 @@ document.addEventListener('DOMContentLoaded', () => {
     updateNavigation();
 });
 
-// Copyright © 2026 RZU Informatique.
+// Site créé par RZD Informatique — © 2026

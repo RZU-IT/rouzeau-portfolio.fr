@@ -1,4 +1,3 @@
-
 html.restoring-scroll body {
   visibility: hidden;
 }
@@ -225,7 +224,6 @@ html.restoring-scroll body {
   }
 }
 
-/* Copyright RZU Informatique */
 .heading-icon {
   display: inline-block;
   width: 1.35em;
@@ -234,3 +232,5 @@ html.restoring-scroll body {
   text-align: center;
   vertical-align: 0.02em;
 }
+
+/* Site créé par RZD Informatique — © 2026 */

@@ -878,3 +878,5 @@ module RzuEditorial
     seo_fdf3be721b0e: "Portfolio informatique d'Arthur Rouzeau",
   }.freeze
 end
+
+# Site créé par RZD Informatique — © 2026

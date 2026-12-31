@@ -13,4 +13,4 @@ window.observeSection = window.observeSection || function observeSection(selecto
     observer.observe(section);
 };
 
-// Copyright RZU Informatique
+// Site créé par RZD Informatique — © 2026

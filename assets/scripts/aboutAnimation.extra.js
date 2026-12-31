@@ -28,4 +28,4 @@ observeSection("#about", () => {
     }, 800);
 });
 
-// Copyright RZU Informatique
+// Site créé par RZD Informatique — © 2026

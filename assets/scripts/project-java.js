@@ -68,4 +68,4 @@ document.addEventListener('DOMContentLoaded', function() {
     window.addEventListener("scroll", showSectionOnScroll);
     window.addEventListener("load", showSectionOnScroll);
 
-// Copyright RZU Informatique
+// Site créé par RZD Informatique — © 2026
