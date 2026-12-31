@@ -1,4 +1,4 @@
-/* University project website — original styles preserved and progressively maintained. */
+
 #zoom,
 #work,
 #about,
@@ -63,7 +63,7 @@
 
 .hero-intro-text {
   color: var(--color-white);
-  background: rgba(0, 0, 0, .5);
+  background: var(--color-rgba-0-0-0-5-aa34cd);
 }
 
 .hero-intro-toggle { display: none; }
@@ -77,11 +77,11 @@
     gap: 12px;
     margin: 20px auto 16px;
     padding: 11px 18px;
-    border: 1px solid rgba(255, 255, 255, .5);
+    border: 1px solid var(--color-rgba-255-255-255-5-e34421);
     border-radius: 999px;
     color: var(--color-white);
-    background: rgba(10, 10, 12, .58);
-    box-shadow: 0 10px 28px rgba(0, 0, 0, .22);
+    background: var(--color-rgba-10-10-12-58-ce3916);
+    box-shadow: 0 10px 28px var(--color-rgba-0-0-0-22-b00a4e);
     font: inherit;
     font-size: .95rem;
     font-weight: 700;
@@ -94,9 +94,9 @@
     width: 18px;
     height: 18px;
     flex: 0 0 18px;
-    border: 1px solid rgba(255, 255, 255, .55);
+    border: 1px solid var(--color-rgba-255-255-255-55-cc9ded);
     border-radius: 50%;
-    transition: transform .35s ease, background-color .35s ease;
+    transition: transform var(--duration-35s-865e8d) ease, background-color var(--duration-35s-865e8d) ease;
   }
 
   .hero-intro-toggle-icon::before,
@@ -128,17 +128,17 @@
     opacity: 0;
     background: transparent;
     transform: translateY(-10px);
-    transition: max-height .6s ease, margin .4s ease, padding .4s ease, opacity .35s ease, transform .45s ease, background-color .4s ease;
+    transition: max-height var(--duration-6s-c366c3) ease, margin var(--duration-4s-889c2f) ease, padding var(--duration-4s-889c2f) ease, opacity var(--duration-35s-865e8d) ease, transform var(--duration-45s-4330fa) ease, background-color var(--duration-4s-889c2f) ease;
   }
 
   #home .hero-intro-text.is-open {
-    max-height: 520px;
+    max-height: none;
     margin-top: 0;
     margin-bottom: 20px;
     padding-top: 16px;
     padding-bottom: 16px;
     opacity: 1;
-    background: rgba(0, 0, 0, .5);
+    background: var(--color-rgba-0-0-0-5-aa34cd);
     transform: translateY(0);
   }
 }
@@ -149,11 +149,11 @@
   margin-left: .18em;
   object-fit: contain;
   transform-origin: 50% 70%;
-  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, .4));
+  filter: drop-shadow(0 4px 8px var(--color-rgba-0-0-0-4-01e9f6));
 }
 
-.portfolio-ruby-cursor.is-typing { animation: ruby-cursor-pulse .42s ease-in-out; }
-.portfolio-ruby-cursor.is-launching { animation: ruby-cursor-launch .85s cubic-bezier(.2, .75, .3, 1) forwards; }
+.portfolio-ruby-cursor.is-typing { animation: ruby-cursor-pulse var(--duration-42s-63cd86) ease-in-out; }
+.portfolio-ruby-cursor.is-launching { animation: ruby-cursor-launch var(--duration-85s-d8643a) cubic-bezier(.2, .75, .3, 1) forwards; }
 
 @keyframes ruby-cursor-pulse {
   50% { transform: translateY(-.13em) rotate(9deg) scale(1.08); }
@@ -183,7 +183,7 @@
     justify-content: flex-start;
     padding: 10px 6px 10px 20px;
     border: 0;
-    border-bottom: 1px solid rgba(212, 63, 82, .2);
+    border-bottom: 1px solid var(--color-rgba-212-63-82-2-75190d);
     border-radius: 0;
     background: transparent;
     text-align: left;
@@ -248,21 +248,7 @@
   #passions p,
   #bilan p {
     line-height: 1.7 !important;
-    color: #c9c9c9;
-  }
-
-  #zoom .row > br {
-    display: none;
-  }
-
-  #zoom .row > [class*="col-"] {
-    width: 100%;
-    padding: 0;
-    margin-bottom: 52px;
-  }
-
-  #zoom .row > [class*="col-"]:last-of-type {
-    margin-bottom: 0;
+    color: var(--color-c9c9c9-95248e);
   }
 
   #zoom h3 {
@@ -328,7 +314,7 @@
 
   #work .media p {
     margin: 0;
-    color: #c9c9c9;
+    color: var(--color-c9c9c9-95248e);
   }
 
   #passions {
@@ -423,6 +409,75 @@
     height: 62px;
     font-size: 1.45rem;
   }
+}
+
+#work .media .fa { line-height: 1; display: grid; place-items: center; }
+#zoom .row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(34px, 5vw, 70px);
+  margin: 0;
+}
+#zoom .row::before, #zoom .row::after { display: none; }
+#zoom .row > [class*="col-"] { width: 100%; padding: 0; min-width: 0; }
+#zoom h2 { margin: 0 auto 1.4em; text-align: center; }
+#zoom h3 { margin-top: 0; text-align: left; text-wrap: balance; }
+#zoom h4 { margin: 1.35em 0 .65em; }
+#zoom p, #zoom li { margin: 0; text-align: left; color: var(--color-c9c9c9-95248e); }
+#zoom p + p { margin-top: 1em; }
+#zoom ul { display: grid; gap: .55em; margin: 0; }
+#fullpage :is(h1,h2,h3,h4,p,li) { overflow-wrap: anywhere; }
+@media (max-width: 960px) {
+  #zoom .row { grid-template-columns: 1fr; max-width: 66ch; margin-inline: auto; }
+  #zoom .row > div + div {
+    border-top: 1px solid var(--color-rgba-255-255-255-14-6c387e);
+    padding-top: 32px;
+  }
+  #fullpage .container { max-width: 100%; }
+}
+@media (max-width: 768px) {
+  #fullpage :is(#zoom, #work, #bilan, #passions, #about) .container {
+    width: 90%;
+    padding-inline: 0;
+  }
+  #work .media { grid-template-columns: 1fr; gap: 10px; }
+  #work .media .fa { width: 42px; height: 42px; font-size: 1.18rem; line-height: 1; margin: 0; }
+  #work .row::before, #work .row::after { display: none; }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  #fullpage #home {
+    padding: 16px 0 !important;
+    display: grid;
+    align-items: center;
+    min-height: 100svh;
+    background-color: var(--color-rgba-0-0-0-0-54-f04aad);
+    background-blend-mode: multiply;
+    height: auto;
+    background-attachment: scroll;
+  }
+
+  #fullpage #home .container { padding-block: 0; min-width: 0; width: 100%; }
+  #fullpage #home h1 {
+    font-size: clamp(1.7rem, 7svh, 2.25rem) !important;
+    margin: 8px auto;
+    padding: 8px 18px;
+    letter-spacing: .06em;
+    color: var(--color-white);
+    border: 0;
+  }
+  #fullpage #home .static-tt { display: none !important; }
+  #fullpage #home .rotate { display: block !important; }
+  #fullpage #home h3 { font-size: 1.05rem !important; margin: 4px auto; }
+  #fullpage #home .btn, #fullpage .hero-intro-toggle.is-ready {
+    min-height: 44px;
+    height: auto;
+    margin: 6px auto;
+    font-size: .98rem !important;
+  }
+  #fullpage :is(#zoom, #about, #work, #passions, #portfolio, #bilan) {
+    padding-block: 36px !important;
+  }
+  #fullpage .section h2 { max-width: none; margin: 0 auto 22px !important; }
 }
 
 /* Copyright RZU Informatique */

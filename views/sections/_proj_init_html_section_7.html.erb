@@ -1,0 +1,19 @@
+<section id="galerie">
+    <h2><%= RzuEditorial::TEXT[:galerie] %></h2>
+    <p><%= RzuEditorial::TEXT[:quelques_images_supplementaires_liees_au_projet] %></p>
+
+    <div class="gallery">
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/sqlmap.png" alt="<%= RzuEditorial::TEXT[:sqlmap] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:injection_sql] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/nmap-fast-scan.png" alt="<%= RzuEditorial::TEXT[:nmap] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:scan_reseau] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/metasploit.png" alt="<%= RzuEditorial::TEXT[:metasploit] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:exploitation_2] %></div>
+      </div>
+    </div>
+  </section>

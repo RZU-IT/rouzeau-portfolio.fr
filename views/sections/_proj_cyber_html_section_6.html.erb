@@ -1,0 +1,19 @@
+<section id="galerie">
+    <h2><%= RzuEditorial::TEXT[:galerie] %></h2>
+    <p><%= RzuEditorial::TEXT[:quelques_images_supplementaires_liees_au_projet] %></p>
+
+    <div class="gallery">
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/elk_cyber.png" alt="<%= RzuEditorial::TEXT[:elk_cyber] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:panel_elk_supervision] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/log4j.jpeg" alt="<%= RzuEditorial::TEXT[:log4j] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:attaque_log4j_cyberattaque] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/misp.png" alt="<%= RzuEditorial::TEXT[:misp] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:misp_partage_d_indicateurs_de_compromission] %></div>
+      </div>
+    </div>
+  </section>

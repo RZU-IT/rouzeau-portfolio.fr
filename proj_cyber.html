@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- University project website — original structure preserved and progressively maintained. -->
+
 <html lang="fr">
 <head>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
@@ -7,11 +7,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projet - Réagir face à une cyberattaque</title>
-  <link rel="stylesheet" href="assets/styles/root.css?v=4">
+  <link rel="stylesheet" href="assets/styles/root.css?v=perf1&amp;entry=20261127">
   <link rel="stylesheet" href="assets/styles/project.css">
     <link rel="stylesheet" href="assets/styles/responsive.css?v=3">
     <link rel="stylesheet" href="assets/styles/project-clean.css?v=16">
     <link rel="stylesheet" href="assets/styles/font-size-project.css?v=2">
+<link rel="stylesheet" href="assets/styles/section-entry.css?v=20261127-entry1">
+<script src="assets/scripts/section-entry.js?v=perf1" defer></script>
 </head>
 <body>
   <div id="abbr-tooltip" class="abbr-tooltip"></div>
@@ -26,13 +28,13 @@
   <section id="objectifs">
     <h2>Objectifs</h2>
     <ul>
-      <li> ▫ Comprendre les étapes d'une attaque : <strong>footprinting, exploitation, persistance</strong></li>
-      <li> ▫ Utiliser des <strong>outils réels</strong> de pentesting</li>
-      <li> ▫ Effectuer des <strong>recherches ciblées</strong> sur une personne (OSINT)</li>
-      <li> ▫ <strong>Explorer une faille récente</strong> : Log4j (analyse de code et exploitation)</li>
-      <li> ▫ Superviser les attaques et <strong>créer des alertes</strong> via ELK</li>
-      <li> ▫ Utiliser un <strong>panel personnalisé</strong> pour surveiller les tentatives d'intrusion</li>
-      <li> ▫ Configurer et utiliser <strong>Suricata</strong> et <strong>un serveur MISP</strong></li>
+      <li> Comprendre les étapes d'une attaque : <strong>footprinting, exploitation, persistance</strong></li>
+      <li> Utiliser des <strong>outils réels</strong> de pentesting</li>
+      <li> Effectuer des <strong>recherches ciblées</strong> sur une personne (OSINT)</li>
+      <li><strong>Explorer une faille récente</strong> : Log4j (analyse de code et exploitation)</li>
+      <li> Superviser les attaques et <strong>créer des alertes</strong> via ELK</li>
+      <li> Utiliser un <strong>panel personnalisé</strong> pour surveiller les tentatives d'intrusion</li>
+      <li> Configurer et utiliser <strong>Suricata</strong> et <strong>un serveur MISP</strong></li>
     </ul>
   </section>
 
@@ -40,14 +42,14 @@
     <h2>Réalisation</h2>
     <p>Nous avons suivi un ensemble d'instructions techniques accompagné d'un questionnaire pour valider nos actions, et fournir des captures de preuve à l'enseignant. Voici les grandes étapes :</p>
     <ul>
-      <li> ▫ <strong><abbr data-title="Footprinting: Collecte d'informations sur une cible pour préparer une attaque.">Footprinting</abbr></strong> : récupération d'informations sur une cible via LinkedIn et Internet</li>
-      <li> ▫ <strong>Première attaque réussie</strong> : connexion à une machine grâce à un mot de passe déduit</li>
-      <li> ▫ <strong>Exploration de <abbr data-title="Log4j: Vulnérabilité critique dans la bibliothèque de journalisation Log4j.">Log4j</abbr></strong> : exploitation de la faille, analyse du code et explication du fonctionnement</li>
-      <li> ▫ <strong>Utilisation de <abbr data-title="Framework pour le développement et l'exécution d'exploits contre des cibles distantes.">Metasploit</abbr></strong> : déploiement d'un malware et mise en place de la persistance</li>
-      <li> ▫ <strong>Utilisation avancée de <abbr data-title="Outil de test d'injection SQL pour détecter et exploiter les failles SQL.">SQLMap</abbr></strong> : attaques <abbr data-title="Structured Query Language: Langage de programmation conçu pour gérer des bases de données relationnelles.">SQL</abbr> via analyse de sites vulnérables</li>
-      <li> ▫ <strong>Intégration d'outils</strong> comme <abbr data-title="Suricata: Outil de détection d'intrusion réseau.">Suricata</abbr> pour la détection d'intrusions</li>
-      <li> ▫ <strong>Supervision avec <abbr data-title="Elasticsearch, Logstash, Kibana: Suite d'outils pour la recherche, l'analyse et la visualisation de données.">ELK</abbr></strong> : remontée d'alertes (comptes suspects, bruteforce, etc.) avec dashboard personnalisé</li>
-      <li> ▫ <strong>Création d'un serveur <abbr data-title="Malware Information Sharing Platform: Plateforme de partage d'informations sur les malwares.">MISP</abbr></strong> pour la gestion de la threat intelligence</li>
+      <li><strong><abbr data-title="Footprinting: Collecte d'informations sur une cible pour préparer une attaque.">Footprinting</abbr></strong> : récupération d'informations sur une cible via LinkedIn et Internet</li>
+      <li><strong>Première attaque réussie</strong> : connexion à une machine grâce à un mot de passe déduit</li>
+      <li><strong>Exploration de <abbr data-title="Log4j: Vulnérabilité critique dans la bibliothèque de journalisation Log4j.">Log4j</abbr></strong> : exploitation de la faille, analyse du code et explication du fonctionnement</li>
+      <li><strong>Utilisation de <abbr data-title="Framework pour le développement et l'exécution d'exploits contre des cibles distantes.">Metasploit</abbr></strong> : déploiement d'un malware et mise en place de la persistance</li>
+      <li><strong>Utilisation avancée de <abbr data-title="Outil de test d'injection SQL pour détecter et exploiter les failles SQL.">SQLMap</abbr></strong> : attaques <abbr data-title="Structured Query Language: Langage de programmation conçu pour gérer des bases de données relationnelles.">SQL</abbr> via analyse de sites vulnérables</li>
+      <li><strong>Intégration d'outils</strong> comme <abbr data-title="Suricata: Outil de détection d'intrusion réseau.">Suricata</abbr> pour la détection d'intrusions</li>
+      <li><strong>Supervision avec <abbr data-title="Elasticsearch, Logstash, Kibana: Suite d'outils pour la recherche, l'analyse et la visualisation de données.">ELK</abbr></strong> : remontée d'alertes (comptes suspects, bruteforce, etc.) avec dashboard personnalisé</li>
+      <li><strong>Création d'un serveur <abbr data-title="Malware Information Sharing Platform: Plateforme de partage d'informations sur les malwares.">MISP</abbr></strong> pour la gestion de la threat intelligence</li>
     </ul>
   </section>
 
@@ -75,34 +77,43 @@
 
     <div class="gallery">
       <div>
-        <img src="assets/images/elk_cyber.png" alt="ELK CYBER" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/elk_cyber.png" alt="ELK CYBER"></button>
         <div class="gallery-caption">Panel ELK - supervision</div>
       </div>
       <div>
-        <img src="assets/images/log4j.jpeg" alt="LOG4J" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/log4j.jpeg" alt="LOG4J"></button>
         <div class="gallery-caption">Attaque Log4J - cyberattaque</div>
       </div>
       <div>
-        <img src="assets/images/misp.png" alt="MISP" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/misp.png" alt="MISP"></button>
         <div class="gallery-caption">MISP - partage d'indicateurs de compromission</div>
       </div>
     </div>
   </section>
 
+  <a href="index.html#card-proj-cyber" class="back-arrow" title="Retour au projet Cybersécurité">
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+    </svg>
+    <span>Retour aux projets</span>
+  </a>
+
   <div class="footer">
     © 2025 - ROUZEAU ARTHUR | RZU-FOLIO
   </div>
 
-  <div id="fullscreen-viewer" style="display: none;">
-    <img alt="" onclick="hideFullscreen()">
-  </div>
+  <dialog id="fullscreen-viewer" aria-labelledby="gallery-label">
+    <img alt="">
+    <span id="gallery-label"></span>
+  </dialog>
 
   <script src="assets/scripts/project.js"></script>
 
   <a href="index.html#card-proj-cyber" class="back-arrow" title="Retour au projet Cybersécurité">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
       <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
     </svg>
+    <span>Retour aux projets</span>
   </a>
 </body>
 </html>

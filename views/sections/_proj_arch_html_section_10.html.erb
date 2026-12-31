@@ -1,0 +1,23 @@
+<section id="galerie">
+    <h2><%= RzuEditorial::TEXT[:galerie] %></h2>
+    <p><%= RzuEditorial::TEXT[:quelques_images_supplementaires_liees_au_projet] %></p>
+
+    <div class="gallery">
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/elk.png" alt="<%= RzuEditorial::TEXT[:elk_supervision] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:elk_supervision] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/zbx.png" alt="<%= RzuEditorial::TEXT[:zabbix_monitoring] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:zabbix_monitoring] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/arch_res.png" alt="<%= RzuEditorial::TEXT[:architecture_reseau] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:architecture_reseau] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/rules.png" alt="<%= RzuEditorial::TEXT[:regles_pare_feu] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:regles_watchguard] %></div>
+      </div>
+    </div>
+  </section>

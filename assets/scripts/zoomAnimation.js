@@ -1,36 +1,18 @@
-document.addEventListener("DOMContentLoaded", () => {
-    const title = document.querySelector("#zoom h2");
-    const subtitles = document.querySelectorAll("#zoom h3");
-    const content = document.querySelectorAll("#zoom p, #zoom li");
-
-    [title, ...subtitles, ...content].filter(Boolean).forEach((element) => {
-        element.style.opacity = "0";
-        element.style.transform = "translateY(20px)";
-        element.style.transition = "all 0.5s ease-out";
-    });
-
-    observeSection("#zoom", () => {
-        if (title) {
-            window.setTimeout(() => {
-                title.style.opacity = "1";
-                title.style.transform = "translateY(0)";
-            }, 100);
+// Be careful when changing this website or this JavaScript file. Retest JavaScript regularly to catch regressions.
+document.addEventListener('DOMContentLoaded', () => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const blocks = document.querySelectorAll('#zoom h2, #zoom .row > div');
+    const observer = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            observer.unobserve(entry.target);
+            entry.target.animate([
+                { opacity: 0, transform: 'translateY(14px)' },
+                { opacity: 1, transform: 'translateY(0)' }
+            ], { duration: 460, easing: 'ease-out' });
         }
-
-        subtitles.forEach((subtitle) => {
-            window.setTimeout(() => {
-                subtitle.style.opacity = "1";
-                subtitle.style.transform = "translateY(0)";
-            }, 200);
-        });
-
-        content.forEach((element) => {
-            window.setTimeout(() => {
-                element.style.opacity = "1";
-                element.style.transform = "translateY(0)";
-            }, 300);
-        });
     });
+    blocks.forEach(block => observer.observe(block));
 });
 
-// Copyright RZU Informatique
+// Copyright © 2026 RZU Informatique.

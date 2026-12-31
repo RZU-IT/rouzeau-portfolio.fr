@@ -1,4 +1,10 @@
-/* University project website — original styles preserved and progressively maintained. */
-#fullscreen-viewer{display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;background-color:rgba(0,0,0,.95);justify-content:center;align-items:center;z-index:1000}#fullscreen-viewer img{max-width:90%;max-height:90%;border:3px solid var(--color-accent);border-radius:10px}#fullscreen-viewer:after{position:absolute;bottom:30px;color:var(--color-text-muted);font-size:.9rem}.gallery img{cursor:pointer;transition:transform .2s}.gallery img:hover{transform:scale(1.03)}
+.gallery img {
+  cursor: zoom-in;
+  transition: transform var(--duration-2s-82e84c);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .gallery img:hover { transform: scale(1.03); }
+}
 
 /* Copyright RZU Informatique */

@@ -1,3 +1,4 @@
+// Be careful when changing this website or this JavaScript file. Retest JavaScript regularly to catch regressions.
 document.addEventListener("DOMContentLoaded", function () {
     const navLinks = document.querySelectorAll(".nav-link");
 
@@ -11,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (target) {
                 window.scrollTo({
                     top: target.offsetTop,
-                    behavior: "smooth"
+                    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"
                 });
             }
         });
@@ -26,4 +27,4 @@ window.addEventListener("pageshow", function () {
     });
 });
 
-// Copyright RZU Informatique
+// Copyright © 2026 RZU Informatique.

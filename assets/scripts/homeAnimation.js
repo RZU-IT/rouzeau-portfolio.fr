@@ -87,7 +87,22 @@ document.addEventListener('DOMContentLoaded', function () {
 
     rotatingTitle.style.transition = 'opacity .45s ease';
     showNextTopic();
-    if (!reducedMotion) window.setInterval(showNextTopic, 1900);
+    if (!reducedMotion) {
+      var visible = !('IntersectionObserver' in window);
+      var timer;
+      function syncTitle() {
+        window.clearInterval(timer);
+        if (visible && !document.hidden) timer = window.setInterval(showNextTopic, 1900);
+      }
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          visible = entries[0].isIntersecting;
+          syncTitle();
+        }).observe(rotatingTitle);
+      }
+      document.addEventListener('visibilitychange', syncTitle);
+      syncTitle();
+    }
   }
 
   if (cvButton && !reducedMotion) {

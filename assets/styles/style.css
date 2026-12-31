@@ -1,4 +1,4 @@
-/* University project website — original styles preserved and progressively maintained. */
+
 html, body {
     height: auto !important;
     overflow-x: hidden !important;
@@ -7,7 +7,7 @@ html, body {
 body {
     background: var(--color-black);
     color: var(--color-text);
-    font-family: 'Raleway', sans-serif;
+    font-family: "Raleway", sans-serif;
     font-size: 16px;
     font-weight: 400;
 }
@@ -54,11 +54,11 @@ h1,h2,h3,h4,h5 {
     -ms-transform: rotateX(0) rotateY(0) rotateZ(0);
     -o-transform: rotateX(0) rotateY(0) rotateZ(0);
     transform: rotateX(0) rotateY(0) rotateZ(0);
-    -webkit-transition: 0.5s;
-    -moz-transition: 0.5s;
-    -ms-transition: 0.5s;
-    -o-transition: 0.5s;
-    transition: 0.5s;
+    -webkit-transition: var(--duration-0-5s-132094);
+    -moz-transition: var(--duration-0-5s-132094);
+    -ms-transition: var(--duration-0-5s-132094);
+    -o-transition: var(--duration-0-5s-132094);
+    transition: var(--duration-0-5s-132094);
     -webkit-transform-origin-x: 50%;
 }
 .rotating.flip {
@@ -135,7 +135,7 @@ h1,h2,h3,h4,h5 {
     transform: rotateX(180deg) translate3d(0,0,100px) scale(0.85,0.85);
 }
   #home {
-    background: url('../images/home-bg.png');
+    background: url("../images/home-bg.png");
     background-size: cover;
     background-repeat: no-repeat;
     padding-top: 120px;
@@ -163,7 +163,7 @@ h1,h2,h3,h4,h5 {
     height: 60px;
     margin-top: 40px;
     padding-top: 18px;
-    transition: all 0.4s ease-in-out;
+    transition: all var(--duration-0-4s-82555d) ease-in-out;
 }
 #home .btn:hover {
     background: var(--color-accent);
@@ -190,7 +190,7 @@ h1,h2,h3,h4,h5 {
     line-height: 55px;
     text-align: center;
     vertical-align: middle;
-    transition: all 0.4s ease-in;
+    transition: all var(--duration-0-4s-82555d) ease-in;
 }
 #work .media .fa:hover {
     background: var(--color-white);
@@ -279,7 +279,7 @@ h1,h2,h3,h4,h5 {
     box-sizing: border-box;
     padding: clamp(12px, 3vw, 28px);
     text-align: center;
-    transition: opacity 0.3s ease-in-out;
+    transition: opacity var(--duration-0-3s-76bdf6) ease-in-out;
 }
 #portfolio .portfolio-thumb:hover .portfolio-overlay {
     cursor: pointer;
@@ -301,9 +301,9 @@ h1,h2,h3,h4,h5 {
     padding: 40px 25px;
     border: 2px solid var(--color-java-accent);
     border-radius: 12px;
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--color-rgba-255-255-255-0-05-9ecb53);
     text-align: center;
-    transition: opacity 0.4s ease, transform 0.4s ease;
+    transition: opacity var(--duration-0-4s-82555d) ease, transform var(--duration-0-4s-82555d) ease;
     will-change: transform;
 }
 
@@ -321,7 +321,7 @@ h1,h2,h3,h4,h5 {
     color: var(--color-white);
     font-size: 1rem;
     cursor: pointer;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform var(--duration-0-3s-76bdf6) ease, box-shadow var(--duration-0-3s-76bdf6) ease;
 }
 
 .portfolio-alt-card:hover .alt-btn {
@@ -363,7 +363,7 @@ h1,h2,h3,h4,h5 {
     border: 2px solid transparent;
     color: var(--color-white);
     font-weight: bold;
-    transition: all 0.4s ease-in-out;
+    transition: all var(--duration-0-4s-82555d) ease-in-out;
 }
 #contact input[type="submit"]:hover {
     background: var(--color-white);
@@ -371,7 +371,7 @@ h1,h2,h3,h4,h5 {
 }
 
 footer {
-    border-top: 1px solid #090909;
+    border-top: 1px solid var(--color-090909-bacabe);
     text-align: center;
     padding-top: 40px;
     padding-bottom: 20px;
@@ -391,9 +391,9 @@ footer hr {
 }
 .social-icon li a {
     border-radius: 50%;
-    color: #606060;
+    color: var(--color-606060-a0ecb1);
     text-decoration: none;
-    transition: all 0.4s ease-in-out;
+    transition: all var(--duration-0-4s-82555d) ease-in-out;
     text-align: center;
     margin-right: 10px;
 }
@@ -420,7 +420,7 @@ footer hr {
     content: "•";
     position: absolute;
     left: 0;
-    color: #f04;
+    color: var(--color-f04-77e23e);
 
 }
 .techniques-title {
@@ -433,14 +433,14 @@ footer hr {
     justify-content: center;
     min-height: 46px;
     padding: 0 22px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid var(--color-rgba-255-255-255-0-2-d94a09);
     border-radius: 999px;
     background: var(--color-accent);
     color: var(--color-white);
     font-weight: 700;
     text-decoration: none;
     box-shadow: none;
-    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    transition: transform var(--duration-0-25s-b3223b) ease, background-color var(--duration-0-25s-b3223b) ease, box-shadow var(--duration-0-25s-b3223b) ease;
 }
 .skills-link:hover,
 .skills-link:focus {
@@ -460,12 +460,7 @@ footer hr {
     width: calc(100% - 64px);
     max-width: 1080px;
 }
-#zoom ul li::before {
-    content: "✔ ";
-     color: var(--color-accent-dark);
-     font-weight: bold;
-    margin-right: 5px;
-}
+
 @keyframes fadeInUp {
     from {
     opacity: 0;
@@ -504,13 +499,13 @@ to {
     animation-fill-mode: forwards;
 }
 .fade-in-up {
-    animation: fadeInUp 1s ease forwards;
+    animation: fadeInUp var(--duration-1s-64c83d) ease forwards;
 }
 .slide-in-left {
-    animation: slideInLeft 1s ease forwards;
+    animation: slideInLeft var(--duration-1s-64c83d) ease forwards;
 }
 .slide-in-right {
-    animation: slideInRight 1s ease forwards;
+    animation: slideInRight var(--duration-1s-64c83d) ease forwards;
 }
 @keyframes bounceIn {
     0% {
@@ -529,28 +524,52 @@ to {
 }
 
 }
+/* Les points ont une cible tactile plus large que le dessin. */
 .nav-indicators {
     position: fixed;
     top: 50%;
-    right: 20px;
+    right: env(safe-area-inset-right, 0px);
     transform: translateY(-50%);
     z-index: 999;
     display: flex;
     flex-direction: column;
-    gap: 12px;
 }
 .nav-indicators .nav-link {
-    width: 14px;
-    height: 14px;
-    background-color: var(--color-text-soft);
-    border-radius: 50%;
-     display: block;
-    transition: background-color 0.3s ease, transform 0.3s ease;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: clamp(24px, 11svh, 42px);
 }
-.nav-indicators .nav-link:hover,
-.nav-indicators .nav-link.active {
-    background-color: var(--color-accent);
-    transform: scale(1.2);
+.nav-indicators .nav-link::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    background: var(--color-text-soft);
+    border-radius: 50%;
+    transition: transform .2s ease, background-color .2s ease;
+}
+.nav-indicators .nav-link:is(:hover, :focus-visible, .active)::before {
+    background: var(--color-accent);
+    transform: scale(1.35);
+}
+
+@media (max-width: 1280px) {
+    .nav-indicators { top: 0; bottom: 0; transform: none; justify-content: center; background: var(--color-111313-28b876); }
+    #fullpage { margin-right: calc(40px + env(safe-area-inset-right, 0px)); }
+}
+@media (max-width: 768px) and (orientation: portrait), (max-height: 200px) {
+    .nav-indicators {
+        inset: auto 0 0;
+        transform: none;
+        flex-direction: row;
+        justify-content: center;
+        background: var(--color-111313-28b876);
+        border-top: 1px solid var(--color-rgba-255-255-255-14-6c387e);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    .nav-indicators .nav-link { height: 40px; width: min(13vw, 48px); }
+    #fullpage { margin-right: 0; padding-bottom: calc(41px + env(safe-area-inset-bottom, 0px)); }
+    html { scroll-padding-bottom: calc(41px + env(safe-area-inset-bottom, 0px)); }
 }
 
 @media (max-width: 767px) {
@@ -581,7 +600,7 @@ to {
 
   #portfolio .portfolio-thumb .portfolio-overlay h4,
   #portfolio .portfolio-thumb .portfolio-overlay h5 {
-    color: white;
+    color: var(--color-white-018fa9);
     text-align: center;
     margin: 6px 0;
     padding: 4px;
@@ -590,3 +609,6 @@ to {
 }
 
 /* Copyright RZU Informatique */
+
+
+html { -webkit-tap-highlight-color: transparent; }

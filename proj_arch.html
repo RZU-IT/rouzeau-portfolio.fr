@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- University project website — original structure preserved and progressively maintained. -->
+
 <html lang="fr">
 <head>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
@@ -7,20 +7,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mon Projet Universitaire</title>
-  <link rel="stylesheet" href="assets/styles/root.css?v=4">
+  <link rel="stylesheet" href="assets/styles/root.css?v=perf1&amp;entry=20261127">
   <link rel="stylesheet" href="assets/styles/project-architecture.css">
     <link rel="stylesheet" href="assets/styles/responsive.css?v=3">
     <link rel="stylesheet" href="assets/styles/project-clean.css?v=16">
     <link rel="stylesheet" href="assets/styles/font-size-project.css?v=2">
+<link rel="stylesheet" href="assets/styles/section-entry.css?v=20261127-entry1">
+<script src="assets/scripts/section-entry.js?v=perf1" defer></script>
 </head>
 <body>
 
   <div class="abbr-tooltip" id="abbr-tooltip"></div>
 
   <a href="index.html#card-proj-arch" class="back-arrow" title="Retour au projet Architecture réseau">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
       <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
     </svg>
+    <span>Retour aux projets</span>
   </a>
 
   <section id="intro">
@@ -32,13 +35,13 @@
   <section id="technos">
     <h2>Environnement</h2>
     <ul>
-      <li> ▫ <strong>Virtualisation :</strong> <abbr data-title="Plateforme de virtualisation open source.">Proxmox</abbr>, <abbr data-title="Plateforme de virtualisation d'entreprise.">VMware ESXi</abbr></li>
-      <li> ▫ <strong>Supervision :</strong> <abbr data-title="Outil de supervision de réseau open source.">Zabbix</abbr>, <abbr data-title="Elasticsearch, Logstash, Kibana: Suite d'outils pour la recherche, l'analyse et la visualisation de données.">ELK Stack</abbr></li>
-      <li> ▫ <strong>Sauvegarde :</strong> <abbr data-title="Solution de sauvegarde et de récupération de données.">Veeam Backup</abbr></li>
-      <li> ▫ <strong>Tests sécurité :</strong> <abbr data-title="Distribution Linux spécialisée dans les tests de sécurité et la cybersécurité.">Kali Linux</abbr>, <abbr data-title="Outil d'audit de sécurité Active Directory.">PingCastle</abbr>, <abbr data-title="Outil d'analyse de protocoles réseau.">Wireshark</abbr>, <abbr data-title="Framework pour le développement et l'exécution d'exploits contre des cibles distantes.">Metasploit</abbr></li>
-      <li> ▫ <strong>Réseaux :</strong> <abbr data-title="Virtual Local Area Network: Un réseau local virtuel qui permet de segmenter un réseau physique en plusieurs réseaux logiques.">VLAN</abbr>, <abbr data-title="Demilitarized Zone: Zone tampon entre un réseau interne et un réseau externe.">DMZ</abbr>, pare-feux <abbr data-title="Marque de pare-feu réseau.">WatchGuard</abbr>, <abbr data-title="Group Policy Objects: Outils de Microsoft pour déployer des configurations sur plusieurs machines.">GPO</abbr>, <abbr data-title="Access Control List: Liste de contrôle d'accès pour les réseaux.">ACL</abbr></li>
-      <li> ▫ <strong>Web :</strong> Site sur une DMZ</li>
-      <li> ▫ <strong>Outils divers :</strong> <abbr data-title="Gestionnaire de mots de passe open source.">Bitwarden</abbr>, <abbr data-title="Outil de diagramme et de schéma.">Draw.io</abbr>, <abbr data-title="Outil de protection contre les attaques par force brute.">Fail2Ban</abbr></li>
+      <li><strong>Virtualisation :</strong> <abbr data-title="Plateforme de virtualisation open source.">Proxmox</abbr>, <abbr data-title="Plateforme de virtualisation d'entreprise.">VMware ESXi</abbr></li>
+      <li><strong>Supervision :</strong> <abbr data-title="Outil de supervision de réseau open source.">Zabbix</abbr>, <abbr data-title="Elasticsearch, Logstash, Kibana: Suite d'outils pour la recherche, l'analyse et la visualisation de données.">ELK Stack</abbr></li>
+      <li><strong>Sauvegarde :</strong> <abbr data-title="Solution de sauvegarde et de récupération de données.">Veeam Backup</abbr></li>
+      <li><strong>Tests sécurité :</strong> <abbr data-title="Distribution Linux spécialisée dans les tests de sécurité et la cybersécurité.">Kali Linux</abbr>, <abbr data-title="Outil d'audit de sécurité Active Directory.">PingCastle</abbr>, <abbr data-title="Outil d'analyse de protocoles réseau.">Wireshark</abbr>, <abbr data-title="Framework pour le développement et l'exécution d'exploits contre des cibles distantes.">Metasploit</abbr></li>
+      <li><strong>Réseaux :</strong> <abbr data-title="Virtual Local Area Network: Un réseau local virtuel qui permet de segmenter un réseau physique en plusieurs réseaux logiques.">VLAN</abbr>, <abbr data-title="Demilitarized Zone: Zone tampon entre un réseau interne et un réseau externe.">DMZ</abbr>, pare-feux <abbr data-title="Marque de pare-feu réseau.">WatchGuard</abbr>, <abbr data-title="Group Policy Objects: Outils de Microsoft pour déployer des configurations sur plusieurs machines.">GPO</abbr>, <abbr data-title="Access Control List: Liste de contrôle d'accès pour les réseaux.">ACL</abbr></li>
+      <li><strong>Web :</strong> Site sur une DMZ</li>
+      <li><strong>Outils divers :</strong> <abbr data-title="Gestionnaire de mots de passe open source.">Bitwarden</abbr>, <abbr data-title="Outil de diagramme et de schéma.">Draw.io</abbr>, <abbr data-title="Outil de protection contre les attaques par force brute.">Fail2Ban</abbr></li>
     </ul>
   </section>
 
@@ -46,10 +49,10 @@
     <h2>Présentation</h2>
     <p>L'objectif était de concevoir un <strong>réseau d'entreprise sécurisé</strong> comprenant :</p>
     <ul>
-      <li> ▫ Comptes utilisateurs centralisés (<abbr data-title="Active Directory: Service d'annuaire pour les réseaux Windows.">AD</abbr>)</li>
-      <li> ▫ Supervision système et réseau</li>
-      <li> ▫ Virtualisation d'environnements</li>
-      <li> ▫ Redondance et plans de secours</li>
+      <li> Comptes utilisateurs centralisés (<abbr data-title="Active Directory: Service d'annuaire pour les réseaux Windows.">AD</abbr>)</li>
+      <li> Supervision système et réseau</li>
+      <li> Virtualisation d'environnements</li>
+      <li> Redondance et plans de secours</li>
     </ul>
   </section>
 
@@ -57,10 +60,10 @@
     <h2>Déroulement</h2>
     <p>En groupe de 4, nous avons débuté par le choix des équipements :</p>
     <ul>
-      <li> ▫ <strong>2 pare-feux WatchGuard</strong> : fiables, peu de vulnérabilités, synchronisation simple</li>
-      <li> ▫ <strong>Proxmox et ESXi</strong> pour la virtualisation</li>
-      <li> ▫ <strong>Veeam</strong> pour les sauvegardes</li>
-      <li> ▫ <strong>Zabbix & ELK</strong> pour la supervision</li>
+      <li><strong>2 pare-feux WatchGuard</strong> : fiables, peu de vulnérabilités, synchronisation simple</li>
+      <li><strong>Proxmox et ESXi</strong> pour la virtualisation</li>
+      <li><strong>Veeam</strong> pour les sauvegardes</li>
+      <li><strong>Zabbix & ELK</strong> pour la supervision</li>
     </ul>
     <p> - Des GPO de base ont été mises en place : fond d'écran, mappage de disques, etc.</p>
   </section>
@@ -69,18 +72,18 @@
     <h2>DMZ</h2>
     <p>Un site web public étant requis, nous avons ajouté une <strong>DMZ</strong> contenant :</p>
     <ul>
-      <li> ▫ Un serveur web sur Rocky Linux (en ligne de commande pour optimiser l'espace)</li>
-      <li> ▫ Un schéma réseau réalisé via <strong><abbr data-title="Outil de diagramme et de schéma.">Draw.io</abbr></strong></li>
-      <li> ▫ Un plan d'adressage <abbr data-title="Internet Protocol: Protocole de communication utilisé pour identifier les appareils sur un réseau.">IP</abbr> clair</li>
-      <li> ▫ Un <strong>compte mail de diffusion</strong> et Bitwarden comme gestionnaire de mots de passe</li>
+      <li> Un serveur web sur Rocky Linux (en ligne de commande pour optimiser l'espace)</li>
+      <li> Un schéma réseau réalisé via <strong><abbr data-title="Outil de diagramme et de schéma.">Draw.io</abbr></strong></li>
+      <li> Un plan d'adressage <abbr data-title="Internet Protocol: Protocole de communication utilisé pour identifier les appareils sur un réseau.">IP</abbr> clair</li>
+      <li> Un <strong>compte mail de diffusion</strong> et Bitwarden comme gestionnaire de mots de passe</li>
     </ul>
   </section>
 
   <section id="systèmes">
     <h2>Systèmes</h2>
     <ul>
-      <li> ▫ <strong><abbr data-title="Système d'exploitation de Microsoft.">Windows</abbr></strong> pour les postes clients</li>
-      <li> ▫ <strong><abbr data-title="Distribution Linux stable et largement utilisée.">Linux Debian</abbr> / <abbr data-title="Distribution Linux optimisée pour les serveurs.">Rocky</abbr></strong> pour les serveurs de supervision, <abbr data-title="Virtual Private Network: Réseau privé virtuel pour sécuriser les communications.">VPN</abbr>, site web</li>
+      <li><strong><abbr data-title="Système d'exploitation de Microsoft.">Windows</abbr></strong> pour les postes clients</li>
+      <li><strong><abbr data-title="Distribution Linux stable et largement utilisée.">Linux Debian</abbr> / <abbr data-title="Distribution Linux optimisée pour les serveurs.">Rocky</abbr></strong> pour les serveurs de supervision, <abbr data-title="Virtual Private Network: Réseau privé virtuel pour sécuriser les communications.">VPN</abbr>, site web</li>
     </ul>
   </section>
 
@@ -93,22 +96,22 @@
     <h2>Cybersécurité</h2>
     <h3>Attaque :</h3>
     <ul>
-      <li> ▫ <strong>Nmap & Sparta</strong> - Scan de ports</li>
-      <li> ▫ <strong>Nikto</strong> - Analyse des failles web</li>
-      <li> ▫ <strong>Skipfish</strong> - Fuzzing & vulnérabilités</li>
-      <li> ▫ <strong>Wireshark</strong> - Analyse réseau</li>
-      <li> ▫ <strong>Hydra & Medusa</strong> - Bruteforce</li>
-      <li> ▫ <strong>Metasploit</strong> - Exploits encadrés</li>
-      <li> ▫ <strong><abbr data-title="Outil utilisé pour trouver toutes les URL disponiles sur un site">Dirbuster</abbr></strong> - Scan pour site web</li>
+      <li><strong>Nmap & Sparta</strong> - Scan de ports</li>
+      <li><strong>Nikto</strong> - Analyse des failles web</li>
+      <li><strong>Skipfish</strong> - Fuzzing & vulnérabilités</li>
+      <li><strong>Wireshark</strong> - Analyse réseau</li>
+      <li><strong>Hydra & Medusa</strong> - Bruteforce</li>
+      <li><strong>Metasploit</strong> - Exploits encadrés</li>
+      <li><strong><abbr data-title="Outil utilisé pour trouver toutes les URL disponiles sur un site">Dirbuster</abbr></strong> - Scan pour site web</li>
     </ul>
     <h3>Défense :</h3>
     <ul>
-      <li> ▫ <strong>ELK & Zabbix</strong> - Surveillance des logs</li>
-      <li> ▫ <strong>Fail2Ban</strong> - Blocage d'IP suspectes</li>
-      <li> ▫ <strong>PingCastle</strong> - Audit de sécurité AD</li>
-      <li> ▫ <strong>GPO & ACL renforcées</strong> - Règles réseaux strictes</li>
-      <li> ▫ <strong>Pare-feu</strong>/IP/Port/Protocole - Configuration des communications</li>
-      <li> ▫ <strong>Politique de mot de passe</strong> complexe et gestion via Bitwarden</li>
+      <li><strong>ELK & Zabbix</strong> - Surveillance des logs</li>
+      <li><strong>Fail2Ban</strong> - Blocage d'IP suspectes</li>
+      <li><strong>PingCastle</strong> - Audit de sécurité AD</li>
+      <li><strong>GPO & ACL renforcées</strong> - Règles réseaux strictes</li>
+      <li><strong>Pare-feu</strong>/IP/Port/Protocole - Configuration des communications</li>
+      <li><strong>Politique de mot de passe</strong> complexe et gestion via Bitwarden</li>
     </ul>
   </section>
 
@@ -130,33 +133,41 @@
 
     <div class="gallery">
       <div>
-        <img src="assets/images/elk.png" alt="ELK - supervision" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/elk.png" alt="ELK - supervision"></button>
         <div class="gallery-caption">ELK - supervision</div>
       </div>
       <div>
-        <img src="assets/images/zbx.png" alt="Zabbix - Monitoring" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/zbx.png" alt="Zabbix - Monitoring"></button>
         <div class="gallery-caption">Zabbix - Monitoring</div>
       </div>
       <div>
-        <img src="assets/images/arch_res.png" alt="Architecture réseau" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/arch_res.png" alt="Architecture réseau"></button>
         <div class="gallery-caption">Architecture réseau</div>
       </div>
       <div>
-        <img src="assets/images/rules.png" alt="Règles pare-feu" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/rules.png" alt="Règles pare-feu"></button>
         <div class="gallery-caption">Règles WatchGuard</div>
       </div>
     </div>
   </section>
 
-  <div id="fullscreen-viewer" onclick="hideFullscreen()">
-    <img alt="Image en plein écran" />
-  </div>
+  <dialog id="fullscreen-viewer" aria-labelledby="gallery-label">
+    <img alt="">
+    <span id="gallery-label"></span>
+  </dialog>
+
+  <a href="index.html#card-proj-arch" class="back-arrow" title="Retour au projet Architecture réseau">
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+    </svg>
+    <span>Retour aux projets</span>
+  </a>
 
   <div class="footer">
     © 2025 - ROUZEAU ARTHUR | RZU-FOLIO
   </div>
 
-  <script src="assets/scripts/project-architecture.js"></script>
+  <script src="assets/scripts/project.js"></script>
 
 </body>
 </html>

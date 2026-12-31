@@ -1,18 +1,26 @@
 <!DOCTYPE html>
-<!-- University project website — original structure preserved and progressively maintained. -->
+
 <html lang="fr">
 <head>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projet - Traitement de données</title>
-  <link rel="stylesheet" href="assets/styles/root.css?v=4">
+  <link rel="stylesheet" href="assets/styles/root.css?v=perf1&amp;entry=20261127">
   <link rel="stylesheet" href="assets/styles/project.css">
     <link rel="stylesheet" href="assets/styles/responsive.css?v=3">
     <link rel="stylesheet" href="assets/styles/project-clean.css?v=16">
     <link rel="stylesheet" href="assets/styles/font-size-project.css?v=2">
+<link rel="stylesheet" href="assets/styles/section-entry.css?v=20261127-entry1">
+<script src="assets/scripts/section-entry.js?v=perf1" defer></script>
 </head>
 <body>
+  <a href="index.html#card-proj-prog" class="back-arrow" title="Retour au projet Programmation">
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+    </svg>
+    <span>Retour aux projets</span>
+  </a>
 
   <div id="abbr-tooltip" class="abbr-tooltip"></div>
 
@@ -83,34 +91,36 @@
 
     <div class="gallery">
       <div>
-        <img src="assets/images/prog2.png" alt="Code Python" onclick="showFullscreen(this)">
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/prog2.png" alt="Code Python"></button>
         <div class="gallery-caption">Exemple de code Python  gestion de CSV</div>
       </div>
       <div>
-        <img src="assets/images/prog1.png" alt="Code commenté" onclick="showFullscreen(this)">
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/prog1.png" alt="Code commenté"></button>
         <div class="gallery-caption">Bloc de code bien commenté et documenté</div>
       </div>
       <div>
-        <img src="assets/images/prog3.png" alt="Structure de code" onclick="showFullscreen(this)">
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/prog3.png" alt="Structure de code"></button>
         <div class="gallery-caption">Structure modulaire du projet</div>
       </div>
     </div>
   </section>
 
-  <div class="footer" style="text-align: center; font-size: 0.9em; color: #888; margin-top: 40px;">
+  <div class="footer" style="text-align: center; font-size: 0.9em; color: var(--inline-6391357d4cad); margin-top: 40px;">
     © 2025 - ROUZEAU ARTHUR | RZU-FOLIO
   </div>
 
-  <div id="fullscreen-viewer" style="display: none;">
-    <img alt="" onclick="hideFullscreen()">
-  </div>
+  <dialog id="fullscreen-viewer" aria-labelledby="gallery-label">
+    <img alt="">
+    <span id="gallery-label"></span>
+  </dialog>
 
   <script src="assets/scripts/project.js"></script>
 
   <a href="index.html#card-proj-prog" class="back-arrow" title="Retour au projet Programmation">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
       <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
     </svg>
+    <span>Retour aux projets</span>
   </a>
 </body>
 </html>

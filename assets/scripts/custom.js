@@ -1,53 +1,43 @@
-function isElementInViewport(el) {
-    const rect = el.getBoundingClientRect();
-    return (
-        rect.top <= (window.innerHeight || document.documentElement.clientHeight) &&
-        rect.bottom >= 0
-    );
-}
-
-function handleScroll() {
-    const sections = document.querySelectorAll('.section');
-    const navLinks = document.querySelectorAll('.nav-indicators .nav-link');
-    let activeSection = null;
-
-    sections.forEach(section => {
-        if (isElementInViewport(section)) {
-            section.classList.add('visible');
-            activeSection = section;
-        }
-    });
-
-    navLinks.forEach(link => link.classList.remove('active'));
-
-    if (activeSection?.id) {
-        document.querySelector(`.nav-indicators .nav-link[href="#${activeSection.id}"]`)?.classList.add('active');
-    }
-}
-
-window.addEventListener('scroll', handleScroll);
+// Be careful when changing this website or this JavaScript file. Retest JavaScript regularly to catch regressions.
 document.addEventListener('DOMContentLoaded', () => {
-    handleScroll();
+    const links = Array.from(document.querySelectorAll('.nav-indicators .nav-link'));
+    const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+    let current = null;
+    let pending = false;
 
-    if (!window.matchMedia('(max-width: 768px)').matches) return;
-
-    const animatedBlocks = document.querySelectorAll('.section:not(#home) .wow');
-    const observer = new IntersectionObserver((entries, currentObserver) => {
-        entries.forEach((entry) => {
-            if (!entry.isIntersecting) return;
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
-            currentObserver.unobserve(entry.target);
+    function updateNavigation() {
+        pending = false;
+        const height = window.innerHeight;
+        let active = links[0];
+        const visible = [];
+        sections.forEach((section, index) => {
+            if (!section) return;
+            const rect = section.getBoundingClientRect();
+            if (rect.top <= height * .35) active = links[index];
+            if (rect.top < height && rect.bottom > 0) visible.push(section);
         });
-    }, { threshold: 0, rootMargin: '0px 0px -42% 0px' });
+        if (window.scrollY + height >= document.documentElement.scrollHeight - 2) {
+            active = links[links.length - 1];
+        }
+        visible.forEach(section => section.classList.add('visible'));
+        if (current === active) return;
+        current?.classList.remove('active');
+        current?.removeAttribute('aria-current');
+        active?.classList.add('active');
+        active?.setAttribute('aria-current', 'location');
+        current = active;
+    }
 
-    animatedBlocks.forEach((block) => {
-        block.style.animation = 'none';
-        block.style.opacity = '0';
-        block.style.transform = 'translateY(24px)';
-        block.style.transition = 'opacity 0.65s ease, transform 0.65s ease';
-        observer.observe(block);
-    });
+    function onChange() {
+        if (pending) return;
+        pending = true;
+        window.requestAnimationFrame(updateNavigation);
+    }
+
+    window.addEventListener('scroll', onChange, { passive: true });
+    window.addEventListener('resize', onChange);
+    window.addEventListener('pageshow', onChange);
+    updateNavigation();
 });
 
-// Copyright RZU Informatique
+// Copyright © 2026 RZU Informatique.

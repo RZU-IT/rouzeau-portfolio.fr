@@ -1,0 +1,19 @@
+<section id="galerie">
+    <h2><%= RzuEditorial::TEXT[:galerie] %></h2>
+    <p><%= RzuEditorial::TEXT[:quelques_images_supplementaires_liees_au_projet] %></p>
+
+    <div class="gallery">
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/prog2.png" alt="<%= RzuEditorial::TEXT[:code_python] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:exemple_de_code_python_gestion_de_csv] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/prog1.png" alt="<%= RzuEditorial::TEXT[:code_commente] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:bloc_de_code_bien_commente_et_documente] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/prog3.png" alt="<%= RzuEditorial::TEXT[:structure_de_code] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:structure_modulaire_du_projet] %></div>
+      </div>
+    </div>
+  </section>

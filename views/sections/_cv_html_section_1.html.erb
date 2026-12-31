@@ -1,0 +1,103 @@
+<section class="left-section">
+    <div class="left-content">
+      <div class="profile">
+
+        <div class="cv-actions">
+          <a href="index.html" class="cv-action cv-action-secondary">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            <span><%= RzuEditorial::TEXT[:retour_au_portfolio] %></span>
+          </a>
+          <a href="assets/public/CV_Arthur_ROUZEAU.pdf" class="cv-action cv-action-primary" download>
+            <i class="fa fa-download" aria-hidden="true"></i>
+            <span><%= RzuEditorial::TEXT[:telecharger_le_cv] %></span>
+          </a>
+        </div>
+
+        <h2 class="name"><%= RzuEditorial::TEXT[:arthur_rouzeau] %></h2>
+        <p class="career"><%= RzuEditorial::TEXT[:etudiant_en_reseaux_et_telecommunications_rt] %></p>
+      </div>
+
+      <div class="contact-info">
+        <h3 class="main-title"><%= RzuEditorial::TEXT[:contact] %></h3>
+        <ul>
+          <li><i class="fa fa-phone"></i> <%= RzuEditorial::TEXT[:nbsp_06_28_03_48_20] %></li>
+          <li><i class="fa fa-fax"></i> <%= RzuEditorial::TEXT[:nbsp_rouzeauarthur_gmail_com] %></li>
+          <li><i class="fa fa-github"></i> <%= RzuEditorial::TEXT[:nbsp] %><a href="https://github.com/ArthurFish6"> <%= RzuEditorial::TEXT[:nbsp_https_github_com_arthurfish6] %></a></li>
+          <li><i class="fa fa-map-marker"></i> <%= RzuEditorial::TEXT[:nbsp_les_tailles_universite_st_martin_d_heres_38400] %></li>
+        </ul>
+      </div>
+
+      <div class="skills-section">
+        <h3 class="main-title"><%= RzuEditorial::TEXT[:skills] %></h3>
+          <ul>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:reseaux_informatiques_et_protocoles] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 95%;"></div></div>
+            </li>
+            <li><p class="skill-title"><abbr title="<%= RzuEditorial::TEXT[:linux_un_systeme_d_exploitation_open_source_largement_utilis] %>"><%= RzuEditorial::TEXT[:linux] %></abbr> <%= RzuEditorial::TEXT[:serveurs_systemes] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 90%;"></div></div>
+            </li>
+            <li><p class="skill-title"><abbr title="<%= RzuEditorial::TEXT[:active_directory_un_service_d_annuaire_developpe_par_microso] %>"><%= RzuEditorial::TEXT[:active_directory] %></abbr></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 70%;"></div></div>
+            </li>
+            <li><p class="skill-title"><abbr title="<%= RzuEditorial::TEXT[:python_un_langage_de_programmation_interprete_polyvalent_et] %>"><%= RzuEditorial::TEXT[:python] %></abbr> <%= RzuEditorial::TEXT[:scripting] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 85%;"></div></div>
+            </li>
+            <li><p class="skill-title"><abbr title="<%= RzuEditorial::TEXT[:bash_un_langage_de_script_et_un_shell_de_commande_utilise_da] %>"><%= RzuEditorial::TEXT[:bash] %></abbr> <%= RzuEditorial::TEXT[:scripting] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 85%;"></div></div>
+            </li>
+            <li><p class="skill-title"><abbr title="<%= RzuEditorial::TEXT[:powershell_un_shell_de_commande_et_un_langage_de_script_deve] %>"><%= RzuEditorial::TEXT[:powershell] %></abbr> <%= RzuEditorial::TEXT[:scripting] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 85%;"></div></div>
+            </li>
+            <li><p class="skill-title"><abbr title="<%= RzuEditorial::TEXT[:ruby_un_langage_de_programmation_dynamique_et_open_source] %>"><%= RzuEditorial::TEXT[:ruby] %></abbr> <%= RzuEditorial::TEXT[:scripting] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 85%;"></div></div>
+            </li>
+            <li><p class="skill-title"><abbr title="<%= RzuEditorial::TEXT[:hypertext_markup_language_le_langage_de_balisage_standard_po] %>"><%= RzuEditorial::TEXT[:html] %></abbr> / <abbr title="<%= RzuEditorial::TEXT[:cascading_style_sheets_un_langage_de_feuille_de_style_utilis] %>"><%= RzuEditorial::TEXT[:css] %></abbr> <%= RzuEditorial::TEXT[:web] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 70%;"></div></div>
+            </li>
+            <li><p class="skill-title"><abbr title="<%= RzuEditorial::TEXT[:structured_query_language_un_langage_de_programmation_concu] %>"><%= RzuEditorial::TEXT[:sql] %></abbr> (<abbr title="<%= RzuEditorial::TEXT[:postgresql_un_systeme_de_gestion_de_base_de_donnees_relation] %>"><%= RzuEditorial::TEXT[:postgresql] %></abbr>, <abbr title="<%= RzuEditorial::TEXT[:sqlite_un_systeme_de_gestion_de_base_de_donnees_relationnell] %>"><%= RzuEditorial::TEXT[:sqlite] %></abbr>)</p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 75%;"></div></div>
+            </li>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:virtualisation] %><abbr title="<%= RzuEditorial::TEXT[:vmware_une_entreprise_qui_fournit_des_logiciels_de_virtualis] %>"><%= RzuEditorial::TEXT[:vmware] %></abbr>, <abbr title="<%= RzuEditorial::TEXT[:virtualbox_un_logiciel_de_virtualisation_open_source_develop] %>"><%= RzuEditorial::TEXT[:virtualbox] %></abbr>)</p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 80%;"></div></div>
+            </li>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:conteneurisation] %><abbr title="<%= RzuEditorial::TEXT[:docker_une_plateforme_de_conteneurisation_qui_permet_de_cree] %>"><%= RzuEditorial::TEXT[:docker] %></abbr>)</p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 75%;"></div></div>
+            </li>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:systemes_de_supervision] %><abbr title="<%= RzuEditorial::TEXT[:zabbix_un_outil_de_surveillance_de_reseau_open_source] %>"><%= RzuEditorial::TEXT[:zabbix] %></abbr>, <abbr title="<%= RzuEditorial::TEXT[:elasticsearch_logstash_kibana_une_suite_d_outils_pour_la_rec] %>"><%= RzuEditorial::TEXT[:elk] %></abbr>)</p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 85%;"></div></div>
+            </li>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:reseaux_industriels] %><abbr title="<%= RzuEditorial::TEXT[:supervisory_control_and_data_acquisition_un_systeme_de_contr] %>"><%= RzuEditorial::TEXT[:scada] %></abbr>)</p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 65%;"></div></div>
+            </li>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:cybersecurite_bases_audit] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 80%;"></div></div>
+            </li>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:documentation_technique] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 85%;"></div></div>
+            </li>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:outils_open_source] %><abbr title="<%= RzuEditorial::TEXT[:gestionnaire_libre_de_parc_informatique_un_outil_de_gestion] %>"><%= RzuEditorial::TEXT[:glpi] %></abbr>, <abbr title="<%= RzuEditorial::TEXT[:openssl_une_bibliotheque_de_cryptographie_open_source] %>"><%= RzuEditorial::TEXT[:openssl] %></abbr><%= RzuEditorial::TEXT[:etc] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 85%;"></div></div>
+            </li>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:telecommunications] %></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 60%;"></div></div>
+            </li>
+            <li><p class="skill-title"><%= RzuEditorial::TEXT[:suite] %> <abbr title="<%= RzuEditorial::TEXT[:microsoft_office_une_suite_bureautique_developpee_par_micros] %>"><%= RzuEditorial::TEXT[:microsoft_office] %></abbr></p>
+                <div class="progress-bar"><div class="progress" style="--progress-width: 85%;"></div></div>
+            </li>
+          </ul>
+      </div>
+
+    <div class="references-section">
+        <h3 class="main-title"><%= RzuEditorial::TEXT[:formations] %></h3>
+        <div class="referee">
+            <h6 class="sub-title" style="font-size: large;"><%= RzuEditorial::TEXT[:certification] %> <abbr title="<%= RzuEditorial::TEXT[:pix_une_certification_en_competences_numeriques] %>"><%= RzuEditorial::TEXT[:pix] %></abbr></h6>
+            <p class="sub-para" style="color: var(--inline-04ad482fa1ee); font-size: 15px;"><%= RzuEditorial::TEXT[:certification_officielle_en_competences_numeriques_securite] %></p>
+        </div>
+        <div class="referee">
+            <h6 class="sub-title" style="font-size: large;"><%= RzuEditorial::TEXT[:formation] %> <abbr title="<%= RzuEditorial::TEXT[:git_un_systeme_de_controle_de_version_distribue] %>"><%= RzuEditorial::TEXT[:git] %></abbr></h6>
+            <p class="sub-para" style="color: var(--inline-04ad482fa1ee); font-size: 15px;"><%= RzuEditorial::TEXT[:formation_sur] %> <abbr title="<%= RzuEditorial::TEXT[:git_un_systeme_de_controle_de_version_distribue] %>"><%= RzuEditorial::TEXT[:git] %></abbr>, <abbr title="<%= RzuEditorial::TEXT[:github_une_plateforme_d_hebergement_de_code_source_et_de_ges] %>"><%= RzuEditorial::TEXT[:github] %></abbr> <%= RzuEditorial::TEXT[:et] %> <abbr title="<%= RzuEditorial::TEXT[:gitlab_une_plateforme_d_hebergement_de_code_source_et_de_ges] %>"><%= RzuEditorial::TEXT[:gitlab] %></abbr> <%= RzuEditorial::TEXT[:creation_de_branches_pull_requests_merge_resolution_de_confl] %></p>
+        </div>
+    </div>
+
+    </div>
+  </section>

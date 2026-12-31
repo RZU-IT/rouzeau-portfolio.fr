@@ -1,0 +1,19 @@
+<section id="galerie">
+    <h2><%= RzuEditorial::TEXT[:galerie] %></h2>
+    <p><%= RzuEditorial::TEXT[:quelques_images_supplementaires_liees_au_projet] %></p>
+
+    <div class="gallery">
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/vlan.jpeg" alt="<%= RzuEditorial::TEXT[:configuration_vlan] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:configuration_des_vlan] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/big2.jpg" alt="<%= RzuEditorial::TEXT[:configuration_routeur] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:configuration_d_un_routeur] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/big.jpeg" alt="<%= RzuEditorial::TEXT[:topologie_reseau] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:topologie_reseau_complete] %></div>
+      </div>
+    </div>
+  </section>

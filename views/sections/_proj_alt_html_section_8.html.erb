@@ -1,0 +1,18 @@
+<section id="galerie">
+    <h2><%= RzuEditorial::TEXT[:galerie] %></h2>
+    <p><%= RzuEditorial::TEXT[:quelques_images_supplementaires_liees_au_projet] %></p>
+    <div class="gallery">
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/glpi.png" alt="<%= RzuEditorial::TEXT[:glpi_gestionnaire_libre_de_parc_informatique] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:glpi_gestion_d_inventaire] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/zabbix.png" alt="<%= RzuEditorial::TEXT[:zabbix_outil_de_supervision_reseau] %>"></button>
+        <div class="gallery-caption"><%= RzuEditorial::TEXT[:zabbix_supervision_reseau] %></div>
+      </div>
+      <div>
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/pc1.jpg" alt="<%= RzuEditorial::TEXT[:desktop] %>"></button>
+      <div class="gallery-caption"><%= RzuEditorial::TEXT[:mon_bureau_en_entreprise] %></div>
+      </div>
+    </div>
+  </section>

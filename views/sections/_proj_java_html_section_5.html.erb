@@ -1,0 +1,24 @@
+<section id="aperçu">
+    <h2><%= RzuEditorial::TEXT[:apercu] %></h2>
+    <p><%= RzuEditorial::TEXT[:l_application_chatrt_presente_une_interface_moderne_et_fonct] %></p>
+
+    <div class="gallery">
+      <div>
+        <img src="assets/images/ChatRT.png" alt="<%= RzuEditorial::TEXT[:interface_principale_chatrt] %>">
+      </div>
+      <div>
+        <img src="assets/images/ChatRT_serveur.png" alt="<%= RzuEditorial::TEXT[:application_chatrt_complete] %>">
+      </div>
+    </div>
+
+    <div class="code-block">
+      <div class="code-header"><%= RzuEditorial::TEXT[:architecture_technique_communication_client_serveur] %></div>
+      <%= RzuEditorial::TEXT[:connexion_client_serveur] %><br>
+      Socket socket = new Socket("localhost", 8080);<br>
+      ObjectOutputStream out = new ObjectOutputStream(socket.getOutputStream());<br>
+      ObjectInputStream in = new ObjectInputStream(socket.getInputStream());<br><br>
+      <%= RzuEditorial::TEXT[:envoi_de_message_json] %><br>
+      Message message = new Message(user, content, timestamp);<br>
+      <%= RzuEditorial::TEXT[:out_writeobject_jsonparser_tojson_message] %>
+    </div>
+  </section>

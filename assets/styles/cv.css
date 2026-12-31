@@ -1,11 +1,11 @@
-/* University project website — original styles preserved and progressively maintained. */
+
 
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
     list-style: none;
-    font-family: 'Nunito', sans-serif;
+    font-family: "Nunito", sans-serif;
 }
 
 li {
@@ -14,7 +14,7 @@ li {
 
 a {
     color: var(--color-accent);
-    transition: color 0.3s ease;
+    transition: color var(--duration-0-3s-76bdf6) ease;
 }
 
 a:hover {
@@ -50,7 +50,7 @@ a:hover {
     padding-top: 1.5rem;
     font-size: 1.2rem;
     text-transform: uppercase;
-    color: #f7f7f7;
+    color: var(--color-f7f7f7-c1d1e4);
 }
 
 .main-content {
@@ -59,21 +59,21 @@ a:hover {
     margin: 2rem auto;
     display: grid;
     grid-template-columns: repeat(7, 1fr);
-    animation: fade-in 1s ease-in;
+    animation: fade-in var(--duration-1s-64c83d) ease-in;
 }
 
 .left-section {
     grid-column: span 2;
     height: 100%;
     background-color: var(--color-surface);
-    animation: slide-in-left 1s ease-out;
+    animation: slide-in-left var(--duration-1s-64c83d) ease-out;
 }
 
 .right-section {
     grid-column: span 5;
     background-color: var(--color-black);
     height: 100%;
-    animation: slide-in-right 1s ease-out;
+    animation: slide-in-right var(--duration-1s-64c83d) ease-out;
 }
 
 .left-content {
@@ -106,7 +106,7 @@ a:hover {
     line-height: 1.2;
     text-align: center;
     text-decoration: none;
-    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    transition: background-color var(--duration-0-25s-b3223b) ease, border-color var(--duration-0-25s-b3223b) ease, color var(--duration-0-25s-b3223b) ease, transform var(--duration-0-25s-b3223b) ease;
 }
 
 .cv-action:hover,
@@ -131,7 +131,7 @@ a:hover {
 
 .cv-action-secondary:hover,
 .cv-action-secondary:focus-visible {
-    background-color: rgba(212, 63, 82, 0.16);
+    background-color: var(--color-rgba-212-63-82-0-16-b02ab3);
 }
 .image {
     width: 100%;
@@ -141,11 +141,11 @@ a:hover {
     width: 100%;
     border-radius: 50%;
     border: 8px solid var(--color-accent);
-    animation: zoom-in 1.2s ease-in-out;
+    animation: zoom-in var(--duration-1-2s-d0b998) ease-in-out;
 }
 .name {
     font-size: 2rem;
-    color: white;
+    color: var(--color-white-018fa9);
     text-align: center;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -153,7 +153,9 @@ a:hover {
     margin-top: 1rem;
 }
 .career {
-    font-size: 1.2rem;
+    font-size: clamp(1rem, 1.35vw, 1.2rem);
+    overflow-wrap: anywhere;
+    text-wrap: balance;
     color: var(--color-text-soft);
     text-align: center;
     text-transform: uppercase;
@@ -166,7 +168,7 @@ a:hover {
     font-size: 1.8rem;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: white;
+    color: var(--color-white-018fa9);
     padding-top: 3rem;
     margin-top: 1rem;
     margin-bottom: 1rem;
@@ -226,13 +228,13 @@ a:hover {
     background-color: var(--color-accent);
     height: 6px;
     border-radius: 12px;
-    animation: fill-bar 2s ease-out forwards;
+    animation: fill-bar var(--duration-2s-389607) ease-out forwards;
 }
 
 .references-section li {
     color: var(--color-accent);
     padding: .2rem 0;
-    animation: fade-in 1.2s ease;
+    animation: fade-in var(--duration-1-2s-d0b998) ease;
 }
 .references-section li i {
     padding-right: .5rem;
@@ -244,7 +246,7 @@ a:hover {
     width: 100%;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: white;
+    color: var(--color-white-018fa9);
     margin-bottom: 0.8rem;
     position: relative;
     margin-top: 1rem;
@@ -276,7 +278,7 @@ a:hover {
 .tl-title-2 {
     letter-spacing: 1px;
     font-size: 1.3rem;
-    color: white;
+    color: var(--color-white-018fa9);
     text-transform: uppercase;
     margin-top: 1rem;
     margin-bottom: 0.5rem;
@@ -317,8 +319,9 @@ a:hover {
 }
 
 @media (max-width: 1200px) {
+    .left-section, .right-section { grid-column: 1; min-width: 0; }
     .main-content {
-        grid-template-columns: repeat(1, 1fr);
+        grid-template-columns: minmax(0, 1fr);
     }
     .profile img {
         width: 40%;
@@ -406,7 +409,7 @@ abbr {
 abbr[data-shown="true"]::after {
   content: attr(title);
   position: absolute;
-  background: #333;
+  background: var(--color-333-9bc4f6);
   color: var(--color-white);
   padding: 6px 10px;
   border-radius: 6px;
@@ -481,7 +484,7 @@ abbr[data-shown="true"]::after {
 
     .skills-list li {
         padding-left: 0;
-        color: #d2d2d2;
+        color: var(--color-d2d2d2-8ab803);
         font-size: .98rem;
         line-height: 1.42;
     }
@@ -500,6 +503,16 @@ abbr[data-shown="true"]::after {
     .right-title::after {
         display: none;
     }
+}
+
+@media (max-width: 768px) {
+    .main-content > section { margin: 0; padding: 0; }
+    .main-content :is(h2,h3,p,li,a) { overflow-wrap: anywhere; }
+    .left-content { padding: 26px 6%; }
+    .name { font-size: clamp(1.2rem, 6vw, 1.65rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .main-content, .left-section, .right-section, .profile img { animation: none; }
 }
 
 /* Copyright RZU Informatique */

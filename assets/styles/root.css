@@ -1,7 +1,10 @@
-/* University project website — original styles preserved and progressively maintained. */
-html { -webkit-tap-highlight-color: transparent; }
-
 :root {
+  --entry-animation: rzu-entry-rise;
+  --entry-duration: 600ms;
+  --entry-distance: 18px;
+  --entry-stagger: 70ms;
+  --entry-ease: cubic-bezier(.22,.61,.36,1);
+
     --color-black: #000000;
     --color-project-bg: #121212;
     --color-surface: #1a1a1a;
@@ -35,3 +38,109 @@ html { -webkit-tap-highlight-color: transparent; }
 }
 
 /* Copyright RZU Informatique */
+
+
+html { -webkit-tap-highlight-color: transparent; }
+
+:root {
+  --color-090909-bacabe: #090909;
+  --color-0d1114-341cea: #0d1114;
+  --color-111313-28b876: #111313;
+  --color-121212-21dced: #121212;
+  --color-171a1d-d9e60e: #171a1d;
+  --color-333-9bc4f6: #333;
+  --color-606060-a0ecb1: #606060;
+  --color-888-639135: #888;
+  --color-c9c9c9-95248e: #c9c9c9;
+  --color-ccc-a99a39: #ccc;
+  --color-d2d2d2-8ab803: #d2d2d2;
+  --color-d43f52-03cbc8: #d43f52;
+  --color-d43f52-47bbf5: #D43F52;
+  --color-f04-77e23e: #f04;
+  --color-f0f0f0-3ae33c: #f0f0f0;
+  --color-f7f7f7-c1d1e4: #f7f7f7;
+  --color-ff6b6b-2701c4: #ff6b6b;
+  --color-fff-e08de7: #fff;
+  --color-ffffff-f2074b: #ffffff;
+  --color-rgba-0-0-0-0-24-89a28d: rgba(0, 0, 0, 0.24);
+  --color-rgba-0-0-0-0-3-898052: rgba(0, 0, 0, 0.3);
+  --color-rgba-0-0-0-0-54-f04aad: rgba(0, 0, 0, 0.54);
+  --color-rgba-0-0-0-0-9-3b3787: rgba(0, 0, 0, 0.9);
+  --color-rgba-0-0-0-0-95-a01d78: rgba(0,0,0,0.95);
+  --color-rgba-0-0-0-22-b00a4e: rgba(0, 0, 0, .22);
+  --color-rgba-0-0-0-4-01e9f6: rgba(0, 0, 0, .4);
+  --color-rgba-0-0-0-4-3d9c0a: rgba(0,0,0,.4);
+  --color-rgba-0-0-0-5-aa34cd: rgba(0, 0, 0, .5);
+  --color-rgba-0-0-0-6-33a084: rgba(0,0,0,.6);
+  --color-rgba-10-10-12-58-ce3916: rgba(10, 10, 12, .58);
+  --color-rgba-10-12-13-82-32dcdd: rgba(10, 12, 13, .82);
+  --color-rgba-212-63-82-0-05-31d8f8: rgba(212, 63, 82, 0.05);
+  --color-rgba-212-63-82-0-1-4ae8f1: rgba(212, 63, 82, 0.1);
+  --color-rgba-212-63-82-0-16-b02ab3: rgba(212, 63, 82, 0.16);
+  --color-rgba-212-63-82-0-3-45a144: rgba(212, 63, 82, 0.3);
+  --color-rgba-212-63-82-0-8-a3cc4a: rgba(212, 63, 82, 0.8);
+  --color-rgba-212-63-82-08-ae32a0: rgba(212, 63, 82, .08);
+  --color-rgba-212-63-82-1-d774d4: rgba(212,63,82,.1);
+  --color-rgba-212-63-82-12-a7a6ea: rgba(212, 63, 82, .12);
+  --color-rgba-212-63-82-2-75190d: rgba(212, 63, 82, .2);
+  --color-rgba-212-63-82-3-c54b3e: rgba(212,63,82,.3);
+  --color-rgba-212-63-82-38-ffe2e0: rgba(212, 63, 82, .38);
+  --color-rgba-212-63-82-72-b264b5: rgba(212, 63, 82, .72);
+  --color-rgba-255-107-107-0-22-286fb7: rgba(255, 107, 107, 0.22);
+  --color-rgba-255-107-107-0-34-facc40: rgba(255, 107, 107, 0.34);
+  --color-rgba-255-255-255-0-035-cd1577: rgba(255, 255, 255, 0.035);
+  --color-rgba-255-255-255-0-05-9ecb53: rgba(255, 255, 255, 0.05);
+  --color-rgba-255-255-255-0-08-350ef6: rgba(255, 255, 255, 0.08);
+  --color-rgba-255-255-255-0-1-d371ff: rgba(255, 255, 255, 0.1);
+  --color-rgba-255-255-255-0-12-208292: rgba(255, 255, 255, 0.12);
+  --color-rgba-255-255-255-0-2-d94a09: rgba(255, 255, 255, 0.2);
+  --color-rgba-255-255-255-0-5-820b03: rgba(255, 255, 255, 0.5);
+  --color-rgba-255-255-255-05-8caa69: rgba(255,255,255,.05);
+  --color-rgba-255-255-255-1-f23509: rgba(255, 255, 255, .1);
+  --color-rgba-255-255-255-14-6c387e: rgba(255, 255, 255, .14);
+  --color-rgba-255-255-255-16-0a3558: rgba(255, 255, 255, .16);
+  --color-rgba-255-255-255-32-8564f5: rgba(255, 255, 255, .32);
+  --color-rgba-255-255-255-5-e34421: rgba(255, 255, 255, .5);
+  --color-rgba-255-255-255-55-cc9ded: rgba(255, 255, 255, .55);
+  --color-rgba-255-255-255-72-71f2db: rgba(255, 255, 255, .72);
+  --color-rgba-255-255-255-76-8a3232: rgba(255, 255, 255, .76);
+  --color-rgba-255-255-255-78-7c1523: rgba(255, 255, 255, .78);
+  --color-rgba-255-255-255-84-5091fc: rgba(255, 255, 255, .84);
+  --color-rgba-255-255-255-88-7e808f: rgba(255, 255, 255, .88);
+  --color-rgba-5-9-12-18-4a10ea: rgba(5, 9, 12, .18);
+  --color-rgba-5-9-12-96-63be34: rgba(5, 9, 12, .96);
+  --color-rgba-7-9-11-08-61a4a9: rgba(7, 9, 11, .08);
+  --color-rgba-7-9-11-92-f4e8db: rgba(7, 9, 11, .92);
+  --color-rgba-7-9-11-94-82e273: rgba(7, 9, 11, .94);
+  --color-white-018fa9: white;
+  --duration-0-25s-b3223b: 0.25s;
+  --duration-0-2s-ac0c05: 0.2s;
+  --duration-0-3s-76bdf6: 0.3s;
+  --duration-0-4s-82555d: 0.4s;
+  --duration-0-5s-132094: 0.5s;
+  --duration-1-2s-d0b998: 1.2s;
+  --duration-1s-64c83d: 1s;
+  --duration-25s-01d8e7: .25s;
+  --duration-2s-389607: 2s;
+  --duration-2s-82e84c: .2s;
+  --duration-35s-865e8d: .35s;
+  --duration-42s-63cd86: .42s;
+  --duration-45s-4330fa: .45s;
+  --duration-4s-889c2f: .4s;
+  --duration-6s-c366c3: .6s;
+  --duration-85s-d8643a: .85s;
+}
+
+:root {
+  --inline-47bbf5fe29d7: #D43F52;
+  --inline-b326329c726c: #1a1a1a;
+  --inline-018fa96a4471: white;
+  --inline-f2074b6cef37: #ffffff;
+  --inline-a99a3936e27e: #ccc;
+  --inline-6391357d4cad: #888;
+  --inline-31d8f81fd7fa: rgba(212, 63, 82, 0.05);
+  --inline-1007f344c7db: #FF6B6B;
+  --inline-9fdbe6f39728: rgba(255, 255, 255, 0.8);
+}
+
+:root { --inline-04ad482fa1ee: antiquewhite; }

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- University project website — original structure preserved and progressively maintained. -->
+
 <html lang="fr">
 <head>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
@@ -7,18 +7,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projet - Initialisation à la cybersécurité</title>
-  <link rel="stylesheet" href="assets/styles/root.css?v=4">
+  <link rel="stylesheet" href="assets/styles/root.css?v=perf1&amp;entry=20261127">
   <link rel="stylesheet" href="assets/styles/project.css">
     <link rel="stylesheet" href="assets/styles/responsive.css?v=3">
     <link rel="stylesheet" href="assets/styles/project-clean.css?v=16">
     <link rel="stylesheet" href="assets/styles/font-size-project.css?v=2">
+<link rel="stylesheet" href="assets/styles/section-entry.css?v=20261127-entry1">
+<script src="assets/scripts/section-entry.js?v=perf1" defer></script>
 </head>
 <body>
   <div id="abbr-tooltip" class="abbr-tooltip"></div>
 
-  <div id="fullscreen-viewer" onclick="hideFullscreen()">
-    <img alt="Image en plein écran" />
-  </div>
+  <dialog id="fullscreen-viewer" aria-labelledby="gallery-label">
+    <img alt="">
+    <span id="gallery-label"></span>
+  </dialog>
 
   <section id="intro">
     <h1>Fondamentaux cyber</h1>
@@ -36,10 +39,10 @@
       Nous avons manipulé plusieurs outils de sécurité :
     </p>
     <ul>
-      <li> ▫ <strong>Nmap</strong> : pour le scan réseau</li>
-      <li> ▫ <strong>SQLMap</strong> : pour tester des injections SQL sur des bases de données</li>
-      <li> ▫ <strong>Nikto</strong> : exploré via un quiz, m'a permis de découvrir des types de scans automatisés</li>
-      <li> ▫ <strong>ExploitDB</strong> : base de données d'anciennes vulnérabilités que j'ai consultée pour comprendre comment certaines attaques sont possibles si les systèmes ne sont pas à jour</li>
+      <li><strong>Nmap</strong> : pour le scan réseau</li>
+      <li><strong>SQLMap</strong> : pour tester des injections SQL sur des bases de données</li>
+      <li><strong>Nikto</strong> : exploré via un quiz, m'a permis de découvrir des types de scans automatisés</li>
+      <li><strong>ExploitDB</strong> : base de données d'anciennes vulnérabilités que j'ai consultée pour comprendre comment certaines attaques sont possibles si les systèmes ne sont pas à jour</li>
     </ul>
   </section>
 
@@ -50,35 +53,35 @@
         <img src="assets/images/project-icons/network-wired.svg" alt="" aria-hidden="true">
         <h2>Logiciels</h2>
         <ul>
-      <li> ▫ <abbr data-title="Network Mapper: Outil d'exploration réseau et de scan de sécurité.">Nmap</abbr></li>
-      <li> ▫ <abbr data-title="Outil de test d'injection SQL pour détecter et exploiter les failles SQL.">SQLMap</abbr></li>
-      <li> ▫ <abbr data-title="Framework pour le développement et l'exécution d'exploits contre des cibles distantes.">Metasploit</abbr></li>
-      <li> ▫ <abbr data-title="Suite d'outils pour effectuer des tests de sécurité des applications web.">Burpsuite</abbr></li>
-      <li> ▫ <abbr data-title="Scanner de vulnérabilités pour les serveurs web.">Nikto</abbr></li>
-      <li> ▫ <abbr data-title="Outil de test de sécurité des applications web.">SkipFish</abbr></li>
-      <li> ▫ <abbr data-title="Framework de test de pénétration.">Jok3r</abbr></li>
-      <li> ▫ <abbr data-title="Outil de brute force pour les répertoires et fichiers web.">dirbuster</abbr></li>
-      <li> ▫ <abbr data-title="Scanner de vulnérabilités pour les sites WordPress.">WPScan</abbr></li>
-      <li> ▫ <abbr data-title="Outils de brute force pour les mots de passe.">Hydra & Medusa</abbr></li>
-      <li> ▫ <abbr data-title="Bibliothèque de cryptographie open source.">OpenSSL</abbr></li>
-      <li> ▫ <abbr data-title="Exploit Database: Base de données d'exploits connus.">Exploit DB</abbr></li>
+      <li><abbr data-title="Network Mapper: Outil d'exploration réseau et de scan de sécurité.">Nmap</abbr></li>
+      <li><abbr data-title="Outil de test d'injection SQL pour détecter et exploiter les failles SQL.">SQLMap</abbr></li>
+      <li><abbr data-title="Framework pour le développement et l'exécution d'exploits contre des cibles distantes.">Metasploit</abbr></li>
+      <li><abbr data-title="Suite d'outils pour effectuer des tests de sécurité des applications web.">Burpsuite</abbr></li>
+      <li><abbr data-title="Scanner de vulnérabilités pour les serveurs web.">Nikto</abbr></li>
+      <li><abbr data-title="Outil de test de sécurité des applications web.">SkipFish</abbr></li>
+      <li><abbr data-title="Framework de test de pénétration.">Jok3r</abbr></li>
+      <li><abbr data-title="Outil de brute force pour les répertoires et fichiers web.">dirbuster</abbr></li>
+      <li><abbr data-title="Scanner de vulnérabilités pour les sites WordPress.">WPScan</abbr></li>
+      <li><abbr data-title="Outils de brute force pour les mots de passe.">Hydra & Medusa</abbr></li>
+      <li><abbr data-title="Bibliothèque de cryptographie open source.">OpenSSL</abbr></li>
+      <li><abbr data-title="Exploit Database: Base de données d'exploits connus.">Exploit DB</abbr></li>
         </ul>
       </div>
       <div class="tool-group">
         <img src="assets/images/project-icons/server.svg" alt="" aria-hidden="true">
         <h2>Failles</h2>
         <ul>
-      <li> ▫ <abbr data-title="Vulnérabilité dans le protocole SMB de Microsoft Windows.">EthernalBlue</abbr></li>
-      <li> ▫ <abbr data-title="Ransomware exploitant la vulnérabilité EternalBlue.">WannaCry</abbr></li>
+      <li><abbr data-title="Vulnérabilité dans le protocole SMB de Microsoft Windows.">EthernalBlue</abbr></li>
+      <li><abbr data-title="Ransomware exploitant la vulnérabilité EternalBlue.">WannaCry</abbr></li>
         </ul>
       </div>
       <div class="tool-group">
         <img src="assets/images/project-icons/python.svg" alt="" aria-hidden="true">
         <h2>Langages</h2>
         <ul>
-      <li> ▫ <abbr data-title="Langage de programmation polyvalent.">Python</abbr> & <abbr data-title="Langage de script orienté objet.">Ruby</abbr></li>
-      <li> ▫ <abbr data-title="Langage de script pour les systèmes Unix.">Bash</abbr></li>
-      <li> ▫ <abbr data-title="Langage de script pour les systèmes Windows.">PowerShell</abbr></li>
+      <li><abbr data-title="Langage de programmation polyvalent.">Python</abbr> & <abbr data-title="Langage de script orienté objet.">Ruby</abbr></li>
+      <li><abbr data-title="Langage de script pour les systèmes Unix.">Bash</abbr></li>
+      <li><abbr data-title="Langage de script pour les systèmes Windows.">PowerShell</abbr></li>
         </ul>
       </div>
     </div>
@@ -122,19 +125,26 @@
 
     <div class="gallery">
       <div>
-        <img src="assets/images/sqlmap.png" alt="SQLMap" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/sqlmap.png" alt="SQLMap"></button>
         <div class="gallery-caption">Injection SQL</div>
       </div>
       <div>
-        <img src="assets/images/nmap-fast-scan.png" alt="Nmap" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/nmap-fast-scan.png" alt="Nmap"></button>
         <div class="gallery-caption">Scan réseau</div>
       </div>
       <div>
-        <img src="assets/images/metasploit.png" alt="Metasploit" onclick="showFullscreen(this)" />
+        <button class="gallery-open" type="button" aria-haspopup="dialog"><img src="assets/images/metasploit.png" alt="Metasploit"></button>
         <div class="gallery-caption">Exploitation</div>
       </div>
     </div>
   </section>
+
+  <a href="index.html#card-proj-init" class="back-arrow" title="Retour au projet Pentest">
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+    </svg>
+    <span>Retour aux projets</span>
+  </a>
 
   <div class="footer">
     © 2025 - ROUZEAU ARTHUR | RZU-FOLIO
@@ -143,9 +153,10 @@
   <script src="assets/scripts/project.js"></script>
 
   <a href="index.html#card-proj-init" class="back-arrow" title="Retour au projet Pentest">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
       <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
     </svg>
+    <span>Retour aux projets</span>
   </a>
 </body>
 </html>

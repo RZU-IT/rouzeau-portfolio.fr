@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- University project website — original structure preserved and progressively maintained. -->
+
 <html lang="fr">
 <head>
     <meta charset="utf-8">
@@ -26,13 +26,9 @@
     <meta name="twitter:title" content="Rouzeau Arthur | RZU Folio">
     <meta name="twitter:description" content="Projets en réseaux, systèmes, cybersécurité, développement et administration informatique.">
     <meta name="twitter:image" content="https://rzu-it.github.io/rouzeau-portfolio.fr/assets/images/home-bg.png">
-    <script>
-        if (location.hash || (performance.getEntriesByType('navigation')[0] || {}).type === 'back_forward') {
-            document.documentElement.classList.add('restoring-scroll');
-        }
-    </script>
+    <script src="assets/scripts/bootstrap-049c2042c048.js?v=20261127-conventions"></script>
 
-    <link rel="stylesheet" href="assets/styles/root.css?v=6">
+    <link rel="stylesheet" href="assets/styles/root.css?v=perf1&amp;entry=20261127">
 
     <link rel="stylesheet" href="assets/styles/bootstrap.min.css">
 
@@ -47,18 +43,20 @@
     <link rel="stylesheet" href="assets/styles/home-responsive.css?v=10">
     <link rel="stylesheet" href="assets/styles/font-size-home.css?v=4">
     <link rel="stylesheet" href="assets/styles/font-size-menu.css?v=2">
+<link rel="stylesheet" href="assets/styles/section-entry.css?v=20261127-entry1">
+<script src="assets/scripts/section-entry.js?v=perf1" defer></script>
 </head>
 <body>
 
-    <div class="nav-indicators">
-        <a href="#home" class="nav-link" title="Accueil"></a>
-        <a href="#about" class="nav-link" title="Compétences"></a>
-        <a href="#portfolio" class="nav-link" title="Projets"></a>
-        <a href="#zoom" class="nav-link" title="Expériences"></a>
-        <a href="#work" class="nav-link" title="Passions"></a>
-        <a href="#passions" class="nav-link" title="Activité"></a>
-        <a href="#bilan" class="nav-link" title="Passions"></a>
-    </div>
+    <nav class="nav-indicators" aria-label="Sections du portfolio">
+        <a href="#home" class="nav-link" title="Accueil" aria-label="Accueil"></a>
+        <a href="#about" class="nav-link" title="Compétences" aria-label="Compétences"></a>
+        <a href="#portfolio" class="nav-link" title="Projets" aria-label="Projets"></a>
+        <a href="#zoom" class="nav-link" title="Expériences" aria-label="Expériences"></a>
+        <a href="#work" class="nav-link" title="Passions" aria-label="Passions"></a>
+        <a href="#passions" class="nav-link" title="Activité" aria-label="Activité"></a>
+        <a href="#bilan" class="nav-link" title="Bilan" aria-label="Bilan"></a>
+    </nav>
 
     <div id="fullpage">
 
@@ -82,7 +80,7 @@
                         <br>Ce sont deux univers très différents de notre monde. Deux univers remplis de mystères.
                         <br>Mon but dans la vie est de faire en sorte que mes deux passions
                         <br>deviennent des univers qui n'aient plus aucun secret pour moi.</p>
-                        <a href="cv.html" class="btn btn-default smoothScroll wow fadeInUp"  style="background-color: #D43F52;" data-wow-delay="1s">MON CV</a>
+                        <a href="cv.html" class="btn btn-default smoothScroll wow fadeInUp"  style="background-color: var(--inline-47bbf5fe29d7);" data-wow-delay="1s">MON CV</a>
                     </div>
                     <div class="col-md-2"></div>
                 </div>
@@ -137,7 +135,7 @@
                         </div>
                         <p style="margin-top: 20px;">
                             <a href="cv.html" class="skills-link">
-                                Voir toutes mes compétences
+                                Mes compétences
                             </a>
                         </p>
                     </div>
@@ -254,22 +252,22 @@
 
         <div id="zoom" class="section">
         <div class="container">
+            <h2>EXPÉRIENCES</h2>
             <div class="row">
 
-            <div class="col-md-6 col-xs-12 wow fadeInLeft" data-wow-delay="0.9s">
-                <h2 style="margin-top: 0.1px;">ZOOM SUR DEUX EXPÉRIENCES</h2>
+            <div class="col-md-6 col-xs-12 wow fadeInLeft">
                 <h3><i class="fa fa-plug heading-icon" aria-hidden="true"></i>Raccordeur fibre optique</h3>
                 <p>
                 <strong>Câblage – Installation – Raccordement</strong><br>
                 <strong>Intervention sur le terrain</strong> chez un auto-entrepreneur à Brignais (38), pour installer et raccorder
-                des réseaux fibre optique.<br><br>
+                des réseaux fibre optique.
+                </p>
+                <p>
                 Ce travail exigeait de <strong>respecter des normes strictes</strong> et de manipuler des composants très sensibles
                 <strong>pour ne pas casser la fibre</strong>. J’ai trié les <strong>fibres optiques</strong> et utilisé des
                 <strong>cassettes de lovage</strong> pour les organiser, en veillant à respecter les <strong>rayons de courbure</strong>
                 et à travailler avec <strong>minutie</strong> pour garantir une installation propre et conforme aux normes.
                 </p>
-                <br/>
-                <br/>
                 <h4>Ce que j’ai appris :</h4>
                 <ul>
                 <li>Être minutieux et respecter les normes de sécurité sur le terrain.</li>
@@ -277,9 +275,8 @@
                 <li>Respecter des standards en matière de sécurité et de câblage.</li>
                 </ul>
             </div>
-            <br/><br/><br/><br/>
 
-            <div class="col-md-6 col-xs-12 wow fadeInRight" data-wow-delay="0.9s">
+            <div class="col-md-6 col-xs-12 wow fadeInRight">
                 <h3><i class="fa fa-lightbulb-o heading-icon" aria-hidden="true"></i>Concepteur d’IHM pour automates</h3>
                 <p>
                 Au sein d'une entreprise spécialisée en automatisation industrielle à Lyon (38), j'ai participé à la création
@@ -291,8 +288,6 @@
                 Le projet a évolué au fil des demandes, m’obligeant à ajuster l’UX /
                 UI en temps réel.
                 </p>
-                <br/>
-                <br/><br/>
                 <h4>Ce que j’ai appris :</h4>
                 <ul>
                 <li>Créer des interfaces utilisateurs pour des environnements industriels.</li>
@@ -304,7 +299,7 @@
         </div>
         </div>
 
-        <div id="work" class="section" style="background: #1a1a1a;">
+        <div id="work" class="section" style="background: var(--inline-b326329c726c);">
             <div class="container">
                 <div class="row">
                     <h2>MES PASSIONS</h2>
@@ -408,7 +403,7 @@
             </div>
         </div>
 
-        <div id="passions" class="section" style="color: white; padding: 20px;">
+        <div id="passions" class="section" style="color: var(--inline-018fa96a4471); padding: 20px;">
             <div class="container">
                 <div class="row">
                     <div class="col-md-12 text-center">
@@ -451,33 +446,33 @@
             </div>
         </div>
 
-        <div id="bilan" class="section" style="background: #1a1a1a; padding: 60px 0;">
+        <div id="bilan" class="section" style="background: var(--inline-b326329c726c); padding: 60px 0;">
         <div class="container">
             <div class="row">
             <div class="col-md-12 wow fadeInUp" data-wow-delay="0.5s">
                 <br/>
-                <h2 style="color: #ffffff; border-bottom: 2px solid #D43F52; padding-bottom: 10px; margin-bottom: 40px;"><i class="fa fa-laptop heading-icon" aria-hidden="true"></i>Mon Bilan Professionnel</h2>
+                <h2 style="color: var(--inline-f2074b6cef37); border-bottom: 2px solid var(--inline-47bbf5fe29d7); padding-bottom: 10px; margin-bottom: 40px;"><i class="fa fa-laptop heading-icon" aria-hidden="true"></i>Mon Bilan Professionnel</h2>
 
                 <div style="margin-bottom: 35px;">
-                <h3 style="color: #ffffff; margin-bottom: 15px;">Réseaux et Télécommunications</h3>
-                <p style="line-height: 1.7; color: #ccc;">
-                    Grâce aux cours du <strong style="color: #D43F52;">BUT RT</strong>, j'ai acquis des compétences solides en configuration réseau (<em>switchs, routeurs, firewalls</em>) et en déploiement d'architectures complètes.
+                <h3 style="color: var(--inline-f2074b6cef37); margin-bottom: 15px;">Réseaux et Télécommunications</h3>
+                <p style="line-height: 1.7; color: var(--inline-a99a3936e27e);">
+                    Grâce aux cours du <strong style="color: var(--inline-47bbf5fe29d7);">BUT RT</strong>, j'ai acquis des compétences solides en configuration réseau (<em>switchs, routeurs, firewalls</em>) et en déploiement d'architectures complètes.
                 </p>
-                <p style="line-height: 1.7; color: #ccc;">
+                <p style="line-height: 1.7; color: var(--inline-a99a3936e27e);">
                     Mon alternance m’a permis d’<strong>analyser, diagnostiquer</strong> et résoudre des problèmes réseau. J’ai aussi appris à utiliser <em>Zabbix, PRTG</em> et <em>Centreon</em> pour la supervision.
                 </p>
                 </div>
 
                 <div style="margin-bottom: 35px;">
-                <h3 style="color: #ffffff; margin-bottom: 15px;">Développement Informatique</h3>
-                <p style="line-height: 1.7; color: #ccc;">
-                    J’ai travaillé avec <strong style="color: #D43F52;">Python</strong> sur des tests unitaires et des applis web dynamiques. Je maîtrise aussi le développement front-end (<em>HTML, CSS, JavaScript</em>).
+                <h3 style="color: var(--inline-f2074b6cef37); margin-bottom: 15px;">Développement Informatique</h3>
+                <p style="line-height: 1.7; color: var(--inline-a99a3936e27e);">
+                    J’ai travaillé avec <strong style="color: var(--inline-47bbf5fe29d7);">Python</strong> sur des tests unitaires et des applis web dynamiques. Je maîtrise aussi le développement front-end (<em>HTML, CSS, JavaScript</em>).
                 </p>
                 </div>
 
                 <div style="margin-bottom: 35px;">
-                <h3 style="color: #ffffff; margin-bottom: 15px;">Gestion de Projet et Méthodes</h3>
-                <p style="line-height: 1.7; color: #ccc;">
+                <h3 style="color: var(--inline-f2074b6cef37); margin-bottom: 15px;">Gestion de Projet et Méthodes</h3>
+                <p style="line-height: 1.7; color: var(--inline-a99a3936e27e);">
                     Ma formation m’a initié aux <strong>méthodes agiles</strong>, à la <strong>documentation technique</strong> et au <strong>travail en équipe</strong> efficace.
                 </p>
                 </div>
@@ -486,32 +481,32 @@
 
             <div class="row" style="margin-top: 50px;">
             <div class="col-md-12 wow fadeInUp" data-wow-delay="0.7s">
-                <h2 style="color: #ffffff; border-bottom: 2px solid #D43F52; padding-bottom: 10px; margin-bottom: 40px;">⌨️ Mon Bilan Personnel</h2>
+                <h2 style="color: var(--inline-f2074b6cef37); border-bottom: 2px solid var(--inline-47bbf5fe29d7); padding-bottom: 10px; margin-bottom: 40px;"><i class="fa fa-user heading-icon" aria-hidden="true"></i>Mon bilan personnel</h2>
 
                 <div style="margin-bottom: 35px;">
-                <h3 style="color: #ffffff; margin-bottom: 15px;">Transition vers le monde professionnel</h3>
-                <p style="line-height: 1.7; color: #ccc;">
-                    Dès ma 2<sup>e</sup> année, j’ai opté pour l’<strong style="color: #D43F52;">alternance</strong>, confrontant mes connaissances à la réalité du terrain, ce qui m’a permis de progresser techniquement et humainement.
+                <h3 style="color: var(--inline-f2074b6cef37); margin-bottom: 15px;">Transition vers le monde professionnel</h3>
+                <p style="line-height: 1.7; color: var(--inline-a99a3936e27e);">
+                    Dès ma 2<sup>e</sup> année, j’ai opté pour l’<strong style="color: var(--inline-47bbf5fe29d7);">alternance</strong>, confrontant mes connaissances à la réalité du terrain, ce qui m’a permis de progresser techniquement et humainement.
                 </p>
                 </div>
 
                 <div style="margin-bottom: 35px;">
-                <h3 style="color: #ffffff; margin-bottom: 15px;">Compétences professionnelles</h3>
-                <p style="line-height: 1.7; color: #ccc;">
+                <h3 style="color: var(--inline-f2074b6cef37); margin-bottom: 15px;">Compétences professionnelles</h3>
+                <p style="line-height: 1.7; color: var(--inline-a99a3936e27e);">
                     J’ai renforcé mon <strong>organisation</strong> et ma <strong>communication</strong> face à des projets concrets, en adoptant une approche plus méthodique.
                 </p>
                 </div>
 
                 <div style="margin-bottom: 35px;">
-                <h3 style="color: #ffffff; margin-bottom: 15px;">Autonomie et responsabilités</h3>
-                <p style="line-height: 1.7; color: #ccc;">
+                <h3 style="color: var(--inline-f2074b6cef37); margin-bottom: 15px;">Autonomie et responsabilités</h3>
+                <p style="line-height: 1.7; color: var(--inline-a99a3936e27e);">
                     Progressivement, j’ai gagné en <strong>autonomie</strong> et pris davantage de responsabilités, avec une meilleure maîtrise des outils et des attentes métier.
                 </p>
                 </div>
 
                 <div style="margin-bottom: 10px;">
-                <h3 style="color: #ffffff; margin-bottom: 15px;">Perspectives d'avenir</h3>
-                <p style="line-height: 1.7; color: #ccc;">
+                <h3 style="color: var(--inline-f2074b6cef37); margin-bottom: 15px;">Perspectives d'avenir</h3>
+                <p style="line-height: 1.7; color: var(--inline-a99a3936e27e);">
                     Mon <strong>BUT3</strong> et mon expérience professionnelle me donnent confiance pour l’avenir. Je me sens prêt à relever les défis dans le domaine des <strong>réseaux et télécoms</strong>.
                 </p>
                 </div>
@@ -524,7 +519,7 @@
             <div class="container">
                 <div class="row">
                     <div class="col-md-12 wow fadeIn" data-wow-delay="0.9s">
-                        <p>© 2025 - ROUZEAU ARTHUR | RZU-FOLIO</p>
+                        <p>© <span data-copyright-year>2025</span> - ROUZEAU ARTHUR | RZU-FOLIO</p>
                         <hr>
                         <ul class="social-icon">
                             <li><a href="https://github.com/ArthurFish6" class="fa fa-github"></a></li>
@@ -532,7 +527,8 @@
                     </div>
                 </div>
             </div>
-        </footer>
+          <p><small>Réalisation RZU Informatique</small></p>
+</footer>
     </div>
 
     <script src="assets/scripts/custom.js?v=2"></script>
@@ -541,13 +537,14 @@
     <script src="assets/scripts/aboutAnimation.core.js?v=2"></script>
     <script src="assets/scripts/aboutAnimation.extra.js?v=2"></script>
 
-    <script src="assets/scripts/homeAnimation.js?v=3"></script>
+    <script src="assets/scripts/homeAnimation.js?v=perf1"></script>
     <script src="assets/scripts/navigation.js?v=2"></script>
 
     <script src="assets/scripts/workAnimation.js?v=2"></script>
     <script src="assets/scripts/zoomAnimation.js?v=2"></script>
     <script src="assets/scripts/abbr-script.js"></script>
 
+<script src="assets/scripts/copyright-year.js" defer></script>
 </body>
 </html>
 
